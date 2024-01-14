@@ -35,7 +35,7 @@ _Use the Preview function_ before saving to avoid multiple minor follow-on chang
 
 
 ## How do I get write permissions?
-The SC currently has write control access, for historical reasons, and discussions on how to make this more transparent and inclusive is ongoing. In the meantime... please simply contact one of the [Organization members with "Owner" status](https://github.com/orgs/supercollider/people) to grant you access. It is helpful to choose someone you know is recently active, as some contributors have periods away from the project.
+The SC wiki currently has write control access, for historical reasons, and discussions on how to make this more transparent and inclusive is ongoing. In the meantime... please simply contact one of the [Organization members with "Owner" status](https://github.com/orgs/supercollider/people) to grant you access. It is helpful to choose someone you know is recently active, as some contributors have periods away from the project.
  
 
 
