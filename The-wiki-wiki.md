@@ -7,9 +7,10 @@ All guidance here is considered a _recommendation_ unless stated otherwise.
 #### Table of contents
 
 - [Making changes](#making-changes)
+   * [How do I get write permissions?](#how-do-i-get-write-permissions)
 - [Duplicate content](#duplicate-content)
 - [Tone and brevity](#tone-and-brevity)
-- [Capitalization in titles and section headers](#Capitalization-in-titles-and-section-headers)
+- [Titles and section headings](#titles-and-section-headings)
 - [Section breaks](#section-breaks)
 - [Tables of contents](#tables-of-contents)
    * [Anchoring back to the top](#anchoring-back-to-the-top)
@@ -31,6 +32,11 @@ It's helpful to consult others in the community ahead of making substantial chan
 Just as you would for git commits, try to make your changes in logical batches and make a note of the change in the "Edit message" field before saving.
 
 _Use the Preview function_ before saving to avoid multiple minor follow-on changes that would clutter the history. 
+
+
+## How do I get write permissions?
+The SC currently has write control access, for historical reasons, and discussions on how to make this more transparent and inclusive is ongoing. In the meantime... please simply contact one of the [Organization members with "Owner" status](https://github.com/orgs/supercollider/people) to grant you access. It is helpful to choose someone you know is recently active, as some contributors have periods away from the project.
+ 
 
 
 # Duplicate content
