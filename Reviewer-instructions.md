@@ -110,10 +110,13 @@ This is meant as a reference checklist of the bare minimum of things to check be
 
 ## Merging
 
-New reviewers should not merge PRs. In general, each PR should be reviewed by at least one person and merged by a different person.
+New Reviewers should not merge PRs. In general, each PR should be reviewed by at least one person and merged by a different person.
 
 If the PR is very trivial, one person can both review and merge. Examples of trivial PRs are typo fixes, formatting fixes, inter-branch merges (for example, `3.10` into `develop`) and cherry-pick branches ("cherry-pick #xyz onto 3.10"), code changes of a few lines that do not change functionality, and documentation improvements of a few lines.
 
+### Squashing commits
+
+In general, best effort should be made to keep the commit history clean and concise, with commit messages that conform to the [Commit message format](https://github.com/mtmccrea/supercollider/wiki/Creating-Pull-Requests#git-commit-message-format). Ideally, this is the responsibility of the PR author, but sometimes this standard isn't met. This can mean that commits should be squashed on merge by the Reviewer. If the commit strategy isn't clear on the part of the PR author, you may want to check in with them before squashing.
 
 ## Labels and Milestones
 
