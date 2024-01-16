@@ -145,7 +145,7 @@ We have continuous integration (CI) provided by AppVeyor (Windows) and Travis (L
 
 - Push your changes to a topic branch in your fork of the SuperCollider repository. If you are working locally, do this with `git push -u origin topic/branch-description`. `origin` should be the remote of your fork; check with `git remote -v`.
 - Submit a pull request to the SuperCollider repository.
-- The core team looks at pull requests on a regular basis in a public meeting. The meeting times are announced on the [scsynth forum](https://scsynth.org/t/dev-meetings-schedule/250?u=mike) and on Slack.
+- The development groups looks at pull requests on a regular basis in a public meeting. The meeting times are announced on the [scsynth forum](https://scsynth.org/t/dev-meetings-schedule/250?u=mike) and on Slack.
 - You may receive feedback and requests for changes. We expect changes to be made in a timely manner. We may close pull requests if they aren't showing any activity.
 
 
