@@ -17,6 +17,7 @@ A directory of development resources.
 ### Project structure, maintenance, planning
 
 - [[Project Structure]]
+- [RFCs - Request For Comment proposals](https://github.com/supercollider/rfcs)
 - [[Continuous integration: GitHub Actions]]
 - [[Continuous integration: Travis and Appveyor]]
 - [[GitHub Actions migration notes]]
