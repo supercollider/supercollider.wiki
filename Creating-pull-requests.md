@@ -169,7 +169,7 @@ As someone who contributes pull requests, you don't necessarily need to do the c
 
 ## How your PR fits into the release cycle
 
-See [[Releasing]] for detailed information on how SC milestones and versions branches are managed.
+See [[Releasing cycle and process]] for detailed information on how SC milestones and versions branches are managed.
 
 
 #### Milestone tags
