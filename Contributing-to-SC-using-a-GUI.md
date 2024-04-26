@@ -2,7 +2,7 @@ Have an idea of something you’d like to contribute to SC, but don’t know how
 
 We’ll use GitHub Desktop so you won’t need to use git directly, or the command line, at all. But you’ll learn the basic git workflow which might be helpful for learning git later.
 
-<!-- TOC start (generated with https://derlin.github.io/bitdowntoc/) -->
+<!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
 
 - [Preliminary steps](#preliminary-steps)
 - [What is going to happen](#what-is-going-to-happen)
@@ -17,9 +17,9 @@ We’ll use GitHub Desktop so you won’t need to use git directly, or the comma
    * [Commit: save your changes](#commit-save-your-changes)
    * [Push: upload your changes to your GitHub origin repo](#push-upload-your-changes-to-your-github-origin-repo)
    * [Making more changes](#making-more-changes)
-      + [A more advanced tip: squashing commits](#a-more-advanced-tip-squashing-commits)
+   * [A more advanced tip: squashing commits](#a-more-advanced-tip-squashing-commits)
       + [Force-pushing after changing branch history](#force-pushing-after-changing-branch-history)
-      + [More advanced tips: amending, undoing, reordering, or returning to previous commits](#more-advanced-tips-amending-undoing-reordering-or-returning-to-previous-commits)
+   * [More advanced tips: amending, undoing, reordering, or returning to previous commits](#more-advanced-tips-amending-undoing-reordering-or-returning-to-previous-commits)
 - [Submitting your changes in a Pull Request](#submitting-your-changes-in-a-pull-request)
    * [Make sure your branch is up to date](#make-sure-your-branch-is-up-to-date)
    * [Create the Pull Request](#create-the-pull-request)
