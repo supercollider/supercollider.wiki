@@ -469,7 +469,7 @@ Just as you can select commits in the **History** list to squash them, GitHub De
 # Submitting your changes in a Pull Request
 
 <!---------------- MAKE SURE YOUR BRANCH IS UP TO DATE ---------------------->
-## Make sure your branch is up to date
+### Make sure your branch is up to date
 
 You’ll be submitting your feature branch changes to be added to the *upstream* `develop` branch. This means they need to have a shared history in order for your changes to be added onto the “tail end” of the *upstream* repo’s history. If some time has passed while making your changes (it’s not uncommon for changes to take days, weeks, months…), you’ll want to update your *local* repo and feature branch to be sure it includes any changes that have been made *upstream* to the `develop` branch while you’ve been working on your feature branch.
 
