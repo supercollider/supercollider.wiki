@@ -13,7 +13,7 @@ A directory of resources for SuperCollider users.
 
 - [[Tutorials]]
 - [[Debugging tips]]
-
+- [[Contributing to SC using a GUI]]
 
 ### Miscellaneous 
 - [[FAQ: Errors]]
