@@ -69,14 +69,14 @@ Once you have your GitHub account set up, head over to the [Supercollider reposi
 - Click the **Fork** button at the top right.
 
 <p align="center">
-<img width="800" alt="Fork from the SuperCollider GitHub repository page" src="https://github.com/mtmccrea/supercollider/assets/923342/3f1f4677-cb9d-4b4e-bc62-bcb6bb9eb540">
+<img width="800" alt="Fork from the SuperCollider GitHub repository page" src="https://github.com/supercollider/supercollider/assets/923342/347a9421-9772-4f61-af02-acc286e0a31a">
 </p>
 
 - When prompted to create a fork, choose an owner (in case you have multiple options), and feel free to just leave all the rest of the defaults.
 
 <p align="center">
 <img width="800" alt="Create a new fork" 
-src="https://github.com/mtmccrea/supercollider/assets/923342/9b03bc03-6dae-4158-a803-e8ddf24e5753">
+src="https://github.com/supercollider/supercollider/assets/923342/20819095-2a42-49cd-b785-591da57386f6">
 </p>
 
 <details>
@@ -99,7 +99,7 @@ src="https://github.com/mtmccrea/supercollider/assets/923342/9b03bc03-6dae-4158-
 After creating your fork of supercollider, you’ll be taken to the _origin_ repository on your GitHub account. Note the url: github.com/`yourGitHubUsername`/supercollider.
 
 <p align="center">
-<img align="center" width="800" alt="You have your very own SC on GitHub" src="https://github.com/mtmccrea/supercollider/assets/923342/bfff1a95-52eb-44e9-bedd-14de115e953d">
+<img align="center" width="800" alt="You have your very own SC on GitHub" src="https://github.com/supercollider/supercollider/assets/923342/1c37409d-765c-45c9-b47f-6aa00e7533a2">
 </p>
 
 Congratulations, you have your very own SuperCollider 😊
@@ -114,7 +114,7 @@ Your fork of SC is stored in your GitHub account. To make changes to the code yo
     - On the GitHub page of your SC fork, click the **Code** button and you’ll see an option to *Open with GitHub Desktop*.
 
 <p align="center">
-<img width="800" alt="Clone from GitHub straight to GitHub Desktop" src="https://github.com/mtmccrea/supercollider/assets/923342/8d4504db-d126-4cd0-9552-135586705a51">
+<img width="800" alt="Clone from GitHub straight to GitHub Desktop" src="https://github.com/supercollider/supercollider/assets/923342/6a4d66b2-da7a-45f2-b4c4-2dde796c020a">
 </p>
 
 - This will take you to the GitHub Desktop app and prompt you to clone the repository. 
@@ -127,7 +127,8 @@ Your fork of SC is stored in your GitHub account. To make changes to the code yo
     - Finally, choose a **Local Path** where you’d like to store the *local* copy of the repository. 
 
 <p align="center">
-<img width="583" alt="Screenshot 2024-04-16 at 22 26 54" src="https://github.com/mtmccrea/supercollider/assets/923342/3c32fbaa-c16d-4af1-932b-3f6cbe953ef1">
+<img width="583" alt="Choose a name and path for your repo"
+src="https://github.com/supercollider/supercollider/assets/923342/e525049c-cbd6-4cb5-903d-b8ff973ee8d6">
 </p>
 
 <details>
@@ -146,7 +147,7 @@ Your fork of SC is stored in your GitHub account. To make changes to the code yo
 With SuperCollider freshly cloned, you’ll see something like this:
 
 <p align="center">
-<img width="800" alt="GitHub Desktop shows your cloned repository with no local changes" src="https://github.com/mtmccrea/supercollider/assets/923342/c4baf9cd-7524-46e0-9769-6f892412e03d">
+<img width="800" alt="GitHub Desktop shows your cloned repository with no local changes" src="https://github.com/supercollider/supercollider/assets/923342/a65cc8f4-f560-42e9-a658-33374f79b24b">
 </p>
 
 Everything went ok? 🤞
@@ -174,7 +175,8 @@ Getting close! A quick review of all these repo copies you've interacted with:
 2. You can now create your own new *feature branch*, to begin your work. From the menu bar, select **Branch → New Branch…**
 
 <p align="center">
-<img width="700" alt="Screenshot 2024-04-17 at 20 22 45" src="https://github.com/mtmccrea/supercollider/assets/923342/0faec20e-ca5e-4d54-af16-225f1d11b192">
+<img width="700" alt="Creating a new branch"
+src="https://github.com/supercollider/supercollider/assets/923342/960869eb-ff85-4bd1-8910-ab18dc8c2514">
 </p>
 
 3. Give your branch a descriptive name. 
@@ -214,7 +216,7 @@ To test the changes we won't need to build a new SuperCollider application. Inst
     - If not, it may be the case that you already had the Help Browser open when running the above code, so the page hasn’t actually been re-rendered. To do this, click the **Reload** (circular blue arrows) at the top right of the Help Browser, next to the text search field.
 
 <p align="center">
-<img width="625" alt="Screenshot 2024-04-17 at 0 39 48" src="https://github.com/mtmccrea/supercollider/assets/923342/5a4d76c1-2788-4461-bcce-2103207e74bb">
+<img width="625" alt="Refresh your Help browser page" src="https://github.com/supercollider/supercollider/assets/923342/6f6ce5a1-6f09-4a24-8e2e-b562b2ee4585">
 </p>
 
 This should refresh the page, with the proper source file shown in the footer. You’ll click this Reload button every time you save new changes to the document’s source file and want to render the results.
@@ -246,7 +248,8 @@ Let’s edit a Help file!
 In this example, we’ll update the `Buffer:*sendCollection` method example to use the [recommended style](https://github.com/supercollider/supercollider/wiki/Style-Guidelines%3A-SuperCollider) for SuperCollider code.
 
 <p align="center">
-<img width="678" alt="Screenshot 2024-04-17 at 20 23 59" src="https://github.com/mtmccrea/supercollider/assets/923342/ebcc13ef-80bb-46ad-b760-177769b8725e">
+<img width="678" alt="Spot the style problems in the Discussion section"
+src="https://github.com/supercollider/supercollider/assets/923342/d96d07ce-f9e2-40bc-8be5-a435d100d50d">
 </p>
 
 A couple things stand out: 
@@ -294,7 +297,8 @@ b.free;
 After saving the change click the **Reload** icon in the top right of the Help Browser and see the change take effect. 💫
 
 <p align="center">
-<img width="671" alt="Screenshot 2024-04-17 at 20 24 29" src="https://github.com/mtmccrea/supercollider/assets/923342/81c40aaa-2b62-423e-ad17-f1b434e9fe3c">
+<img width="671" alt="The corrected code style in the Buffer.schelp file"
+src="https://github.com/supercollider/supercollider/assets/923342/ea394cdf-1a7c-4086-b17b-3b439dc01a2c">
 </p>
 
 Soooooo much better! 🤩
@@ -311,7 +315,7 @@ Soooooo much better! 🤩
     You’ll see the changes show up in the list of changed files on the left, and in the file difference (“diff”) display on the right.
 
 <p align="center">
-<img width="800" alt="Viewing the diff of your changes" src="https://github.com/mtmccrea/supercollider/assets/923342/d28534e4-bafb-407e-bc35-9802ef3e93ab">
+<img width="800" alt="Viewing the diff of your changes" src="https://github.com/supercollider/supercollider/assets/923342/7981ae85-d0ca-4839-ba67-55f16a5ca7df">
 </p>
 
 5. Inspect the changes.
@@ -346,10 +350,10 @@ Here’s what it looks like in this example: `docs: Buffer: update style in send
 
 <p align="center">
 <img width="800" alt="Write a commit message" 
-src="https://github.com/mtmccrea/supercollider/assets/923342/cd24d69b-7a40-4097-9732-511e4d70a8cf">
+src="https://github.com/supercollider/supercollider/assets/923342/97716d5f-4d7f-4217-a0d0-54b890ca0506">
 </p>
 
-Now click the **Commit to topic/…** button.
+Now click the **Commit to topic/ …** button.
 
 The diff disappears and you see the status “No local changes”. This means your code has all been saved into the repo’s history!
 
@@ -362,8 +366,8 @@ Click on the **History** tab in the upper left and you’ll now see the change y
 Notice there’s an arrow next to your commit, meaning that it doesn’t yet exist in your remote *origin* repo on GitHub.
 
 <p align="center">
-<img width="800" alt="Changes need to be pushed to your GitHub repo" 
-src="https://github.com/mtmccrea/supercollider/assets/923342/b07427f9-c410-4cd4-bcfd-43330e160553">
+<img width="800" alt="Changes need to be pushed to your GitHub repo"
+src="https://github.com/supercollider/supercollider/assets/923342/6d7e797c-32ae-441d-bb3c-251759f2baae">
 </p>
 
 To “push” (upload) it there, click **Publish Branch** in the top right.
@@ -373,9 +377,10 @@ This pushes your local feature branch, with the commit stored on it, to the *ori
 You can confirm this by going to you forked repo on GitHub. You’ll see a banner there indicating that you’ve updated the repo, and you’ll notice your commit message listed as the most recent commit:
 
 <p align="center">
-<img width="800" alt="Publish and push your changes" 
-src="https://github.com/mtmccrea/supercollider/assets/923342/157d10e8-19f9-4bcf-805d-65f9bc48fe1f">
+<img width="800" alt="Your publish branch and changes are seen in your GitHub repo's branch page" 
+src="https://github.com/supercollider/supercollider/assets/923342/59e96cad-ca52-478b-9390-a3ac6686e8ea">
 </p>
+
 
 <!----------------- MAKING MORE CHANGES ------------------>
 ## Making more changes
@@ -397,7 +402,7 @@ Add your commit message.
 
 <p align="center">
 <img width="800" alt="Add a message to your second commit"
-src="https://github.com/mtmccrea/supercollider/assets/923342/416e333b-e11c-46d4-8f73-151155b7b325">
+src="https://github.com/supercollider/supercollider/assets/923342/0bc7d8fe-a4de-47bb-9e78-c51e13c13f82">
 </p>
 
 Click **Commit.**
@@ -408,38 +413,46 @@ Great! You can call your changes done and skip to [Submitting your changes in a 
 
 Or … you can consider a couple more tips. Before you push your changes, perhaps you’re thinking that these changes are very similar and may not need to be considered *separate* changes, they could just be one change…
 
-### A more advanced tip: squashing commits
+
+<!----------------- ADVANCED TIPS: SQUASHING ------------------>
+## A more advanced tip: squashing commits
 
 You can compress multiple changes into one, by *squashing* the commits (merging them into one). To do this, shift-click to select both commits in the **History** list, then right-click to select **Squash 2 Commits…**
 
 <p align="center">
 <img width="700" alt="Select multiple commits in the History, right click, squash commits."
-src="https://github.com/mtmccrea/supercollider/assets/923342/7a3bcfc0-4a18-4878-86cf-c949419b180c">
+src="https://github.com/supercollider/supercollider/assets/923342/67765c14-749f-4d12-aff3-28e8784ab0e0">
 </p>
 
 You’ll then be presented with a dialog to update the new *single* commit message and description that will replace the previous two. It auto-populates with the most recent commit message by default, and any other messages from commits being squashed into the **Description** field. In our case, a single message without a **Description** will be enough:
 
 <p align="center">
 <img width="482" alt="Give the squashed commits a new Description."
-src="https://github.com/mtmccrea/supercollider/assets/923342/a3d519a1-5022-4a53-8be3-859d1df95c78">
+src="https://github.com/supercollider/supercollider/assets/923342/44fe3b75-e3c2-4147-a220-3a09a5f0c14b">
 </p>
 
 You’ll be asked whether your sure you want to squash… it’s worth considering because you can’t undo this!
 
+
+<!----------------- FORCE PUSHING ------------------>
 ### Force-pushing after changing branch history
 
-You’ll now this this single squashed commit in the history, with the arrow next to it indicating it hasn’t yet been pushed to your remote *origin* repo. Note that the **Push origin** button now says **Force push origin.** This is because your first commit was pushed to the remote repo, but now you’ve overwritten that commit in your *local* repo by squashing it with your second commit. This created a new commit that replaces both previous commits. As the name implies, *force pushing* it will force your remote repo to be in sync with your local repo by overwriting your first commit there with this new one (which contains both of your changes).
+You’ll now see this single squashed commit in the history, with the arrow next to it indicating it hasn’t yet been pushed to your remote *origin* repo. Note that the **Push origin** button now says **Force push origin.** This is because your first commit was pushed to the remote repo, but now you’ve overwritten that commit in your *local* repo by squashing it with your second commit. This created a new commit that replaces both previous commits. As the name implies, *force pushing* it will force your remote repo to be in sync with your local repo by overwriting your first commit there with this new one (which contains both of your changes).
 
 You can also *Force push* from the menu bar: **Repository → Force push…**
 
 - A note of caution about force pushing
-    
+
+    (_This is optional reading if this is your first time through this tutorial._)
+
     *CAUTION*: In general, you only want to *force* push to your remote repo *if you’re the only one making changes to your branch*. If you were collaborating with someone else to make changes on a shared branch, they would be making updates to the remote repo as well. You would both periodically pull each others changes into your local copy to build on top of. This requires that you have an *exact* shared history. Because *force* pushing overwrites that shared history, your collaborator may have pulled your previous commits to build on, but you then overwrote them so you both have divergent histories!
     
 
 Note: Because *force push* performs a rewriting operation to your changed files under the hood, you may be prompted by your IDE that the file you were editing has been changed externally. That’s ok. In the case of the SC IDE, just click “Reload” when prompted.
 
-### More advanced tips: amending, undoing, reordering, or returning to previous commits
+
+<!----------------- MORE ADVANCED TIPS, REORDERING, ETC ------------------>
+## More advanced tips: amending, undoing, reordering, or returning to previous commits
 
 Just as you can select commits in the **History** list to squash them, GitHub Desktop lets you make other changes to your commit history. For example:
 
@@ -466,7 +479,7 @@ GitHub Desktop makes this easy with one step:
 
 <p align="center">
 <img width="361" alt="Update your local feature branch with changes on the upstream develop branch."
-src="https://github.com/mtmccrea/supercollider/assets/923342/a82988ec-ae8d-4782-8749-220bcaeb7a5c">    
+src="https://github.com/supercollider/supercollider/assets/923342/52878294-9786-416e-87bb-d081c145c1a7">
 <p align="center">
 
 - More background
@@ -488,15 +501,16 @@ You’ll be submitting your feature branch changes to be added to the public *up
 
 <p align="center">
 <img width="401" alt="Create a pull request from GitHub Desktop"
-src="https://github.com/mtmccrea/supercollider/assets/923342/e1a449f1-0898-4971-a585-fab2778a5c45">
+src="https://github.com/supercollider/supercollider/assets/923342/7f912d51-d9da-4037-9e4b-f5d3ab2d31e3">
 </p>
 
 You can also create a Pull Request from the GitHub page of your `supercollider` fork by viewing your feature branch, and a banner will show at the top of the page giving you the option to create a Pull Request.
 
 <p align="center">
 <img width="700" alt="Create a pull request from your GitHub branch page."
-src="https://github.com/mtmccrea/supercollider/assets/923342/9b789630-0164-4ca4-b367-01a583fddf40">
+src="https://github.com/supercollider/supercollider/assets/923342/9895f7c3-0d6c-4939-9c14-a19743833238">
 </p>
+
 
 <!---------------- THE PULL REQUEST TEMPLATE ---------------------->
 ### The Pull Request template
@@ -504,8 +518,8 @@ src="https://github.com/mtmccrea/supercollider/assets/923342/9b789630-0164-4ca4-
 On GitHub, the Pull Request is initiated with the PR template:
 
 <p align="center">
-<img width="800" alt="The PR template."
-src="https://github.com/mtmccrea/supercollider/assets/923342/fa933a9c-8f77-413a-80ef-fb6fac377659">
+<img width="800" alt="The Pull Request template."
+src="https://github.com/supercollider/supercollider/assets/923342/2d196884-deec-4e0c-9a48-46fbbe60f843">
 </p>
 
 First, confirm some details:
