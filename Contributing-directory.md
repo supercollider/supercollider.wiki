@@ -8,12 +8,12 @@ A directory of resources for contributing to the SuperCollider project.
 - [[Creating pull requests]]
   - [[Rebasing a PR]]
   - [Commit message format](https://github.com/mtmccrea/supercollider/wiki/Creating-Pull-Requests#git-commit-message-format)
-- [[Contributing Help files, Tutorials and other SCDocs]]
-- [[FAQ: Changes to SC]]
 
 
 ### Workflow
-    
+
+- [[Contributing Help files, Tutorials and other SCDocs]]
+- [[Contributing to SC using a GUI]]    
 - [[git workflow and guidelines]]  
 - [[git cheat sheet]]
 - [[Generating crash reports]]
@@ -33,5 +33,6 @@ A directory of resources for contributing to the SuperCollider project.
 
 ### More
 
-- [[UGen quality standards]]
 - [[The wiki wiki]]
+- [[FAQ: Changes to SC]]
+- [[UGen quality standards]]
