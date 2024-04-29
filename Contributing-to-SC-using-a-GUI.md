@@ -201,7 +201,7 @@ To test the changes we won't need to build a new SuperCollider application. Inst
     
     ```supercollider
     ~defaultHelpDir = SCDoc.helpSourceDir; // store the current (default) help dir
-    SCDoc.helpSourceDir_("/Path/to/my/supercollider/HelpSource");
+    SCDoc.helpSourceDir_("/Path/to/my/supercollider/HelpSource"); // <- no trailing slash!
     SCDoc.indexAllDocuments(clearCache: true); // force update from source file
     ```
     
