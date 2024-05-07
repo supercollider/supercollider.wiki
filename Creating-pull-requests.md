@@ -109,7 +109,21 @@ For example:
 
 Look at previous commits in the repository for inspiration.
 
-[_**TODO:**_ add a list of component tags]
+Some common `comp:` tags include
+- `classlib:` SC class library
+- `sclang:` sclang C++ implementation (primitives, etc.)
+- `scsynth:` sc synth server
+- `supernova:` supernova server
+- `tests:` UnitTest class, refactors of existing tests, etc.; don't use if just adding tests as part of a PR
+- `plugins:` server plugins (UGens)
+- `help:` (`docs:`) schelp documentation
+- `proj docs`: READMEs, info on contributing, etc.
+- `SCDoc:` scdoc syntax, parser, and renderer.
+- `examples:` anything in the _examples/_ directory
+- `build:` CMake build system
+- `CI:` continuous integration and deployment (github actions, etc.)
+- `HID:` HID support / hidapi module
+- `IDE:` SuperCollider IDE
 
 ### Body
 
