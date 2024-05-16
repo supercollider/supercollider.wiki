@@ -3,11 +3,7 @@ A directory of resources about SuperCollider community activity.
 
 ### Where to find us
 
-- [[Community channels]]
-- A list of admins of scsynth.org are [here](https://scsynth.org/g/admins).
-- The supercollider GitHub "organisation"
-  - A list of People (Owners and Members) can be found [here](https://github.com/orgs/supercollider/people)
-  - Teams can be found [here](https://github.com/orgs/supercollider/teams), including lists of Admins, Reviewers, and other contributor categories
+- [[Community channels]] (including forums, code sharing, social, and administrator lists)
 
 
 ### Made with SuperCollider
