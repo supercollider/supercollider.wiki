@@ -8,6 +8,7 @@ Here you'll find various ways of getting in touch with the rest of the community
 - [scsynth.org](#scsynthorg)
 - [Discord, Slack](#discord-slack)
 - [SCCode.org](#sccodeorg)
+- [Admin lists](#admin-lists)
 - [Developer meetings](#developer-meetings)
 - [Mailing list archives](#mailing-list-archives)
 - [Meetups and Events](#meetups-and-events)
@@ -33,6 +34,12 @@ Much activity happens on our [Discord server](https://discord.gg/nvUsUNkC), alon
 
 ## SCCode.org
 Share code and search through others' fun experiments at [sccode.org](https://sccode.org/).
+
+## Admin lists
+- A list of admins of scsynth.org are [here](https://scsynth.org/g/admins).
+- The supercollider GitHub "organisation"
+  - A list of People (Owners and Members) can be found [here](https://github.com/orgs/supercollider/people)
+  - Teams can be found [here](https://github.com/orgs/supercollider/teams), including lists of Admins, Reviewers, and other contributor categories
 
 
 ## Developer meetings
