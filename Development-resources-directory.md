@@ -27,6 +27,7 @@ A directory of development resources.
 - [[Miscellaneous project information (CI, maintenance scripts, etc.)]]
 - [[Project directions]]
 - [SC user survey](https://supercollider.github.io/survey/2019/02/24/supercollider-user-survey-2019-results.html)
+- Lists of GitHub, website, and forum administrators can be found in the [[Community Channels]] page.
 
 
 ### Style guidelines
