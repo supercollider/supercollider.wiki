@@ -7,6 +7,7 @@ Here you'll find various ways of getting in touch with the rest of the community
 - [GitHub](#github)
 - [scsynth.org](#scsynthorg)
 - [Discord, Slack](#discord-slack)
+- [SCCode.org](#sccodeorg)
 - [Developer meetings](#developer-meetings)
 - [Mailing list archives](#mailing-list-archives)
 - [Meetups and Events](#meetups-and-events)
@@ -28,6 +29,10 @@ Join the forums at [scsynth.org](http://scsynth.org/). You can share code or mus
 ## Discord, Slack
 
 Much activity happens on our [Discord server](https://discord.gg/nvUsUNkC), along with our [Slack channel](https://join.slack.com/t/scsynth/shared_invite/zt-ezoyz15j-SVM7JVul94pxtDiUDRnd0w).
+
+
+## SCCode.org
+Share code and search through others' fun experiments at [sccode.org](https://sccode.org/).
 
 
 ## Developer meetings
