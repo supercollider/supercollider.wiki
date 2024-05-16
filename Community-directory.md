@@ -3,7 +3,7 @@ A directory of resources about SuperCollider community activity.
 
 ### Where to find us
 
-- [[Community channels]] (including forums, code sharing, social, and administrator lists)
+- [[Community channels]] (including forums, code sharing, social, development meetings and administrator lists)
 
 
 ### Made with SuperCollider
