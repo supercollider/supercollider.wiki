@@ -70,6 +70,7 @@ Ideally we aim for **3-4 months** though it can extend to **6+ months**. The tim
 # Release checklist
 
 - [ ]  When you're done with patch releases, bump up `SCVersion.txt` in `develop` to `3.Xdev`.
+- [ ]  In the official [sc-docs repo](https://github.com/supercollider/sc-docs), update the branch in Dockerfile so it builds from the new version's help source.
 - [ ]  On release, post the changelog to the following announcement channels:
     - Post a full version with all pull request links to:
         - [ ]  *[CHANGELOG.md](http://changelog.md/)*
