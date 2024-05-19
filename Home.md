@@ -6,7 +6,7 @@ If you’re here because you’d like to _contribute_ to the project, that's **g
 
 If you’re here looking for information on _using_ or _installing_ SuperCollider, the [User resources](User-Resources-Directory) has general information about SC, installation instructions, links to tutorials, and more.
 
-SuperCollider language Help files, Tutorials, and Guides are viewable online at [https://doc.sccode.org/](https://doc.sccode.org/).
+SuperCollider language **Help files, Tutorials, and Guides** are viewable online at https://docs.supercollider.online.
 
 
 <!-- This section is linked to in [[Contributing to SuperCollider]] -->
