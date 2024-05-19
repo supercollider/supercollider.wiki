@@ -11,6 +11,7 @@ A directory of resources for SuperCollider users.
 
 ### Learning
 
+- The official Help file system (Class help, Guides, Tutorials, Overviews) are viewable online at https://docs.supercollider.online. Note these do not currently host help docs from external libraries such as SC3-plugins or Quarks.
 - [[Tutorials]]
 - [[Debugging tips]]
 - [[Contributing to SC using a GUI]]
