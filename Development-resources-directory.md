@@ -28,7 +28,7 @@ A directory of development resources.
 - [[Project directions]]
 - [SC user survey](https://supercollider.github.io/survey/2019/02/24/supercollider-user-survey-2019-results.html)
 - Lists of GitHub, website, and forum administrators can be found in the [[Community Channels]] page.
-- A development version of the Help docs is available at [dev.docs.supercollider.online](https://dev.docs.supercollider.online/), reflecting the latest additions to the documentation in the develop branch.
+- A development version of the Help docs is available at [dev.docs.supercollider.online](https://dev.docs.supercollider.online/), reflecting the latest additions to the documentation in the `develop` branch.
 
 
 ### Style guidelines
