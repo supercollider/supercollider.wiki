@@ -330,6 +330,15 @@ Chain Reactions/Five Events [http://sampluta.com/compositionChainReactions.html]
 
 [https://www.dropbox.com/s/medpwaac7xwen3v/alloy%20%282013%29.pdf](https://www.dropbox.com/s/medpwaac7xwen3v/alloy%20%282013%29.pdf)
 
+## Pierre Alexandre Tremblay
+
+**portrait d’un ami singulier et pluriel** (2023, 17’30), for electric guitar and electronics
+[https://electrocd.com/en/oeuvre/52463-portrait-d-un-ami-singulier-et-pluriel](https://electrocd.com/en/oeuvre/52463-portrait-d-un-ami-singulier-et-pluriel)
+(Film to come)
+
+**une promenade improbable** (2023, 20’), for modular synthesiser and electronics
+[https://electrocd.com/en/oeuvre/53036-une-promenade-improbable](https://electrocd.com/en/oeuvre/53036-une-promenade-improbable)
+[https://youtu.be/OCBW35y68Zs?feature=shared&t=3120](https://youtu.be/OCBW35y68Zs?feature=shared&t=3120)
 
 ## Scott Worthington
 
