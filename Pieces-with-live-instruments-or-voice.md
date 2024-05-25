@@ -354,6 +354,9 @@ Chain Reactions/Five Events [http://sampluta.com/compositionChainReactions.html]
 **Broken Allegory** - for percussion and realtime electronics
 [https://soundcloud.com/muellmusik/broken-allegory](https://soundcloud.com/muellmusik/broken-allegory)
 
+**Vivid** - for accordion and electronics
+[https://www.youtube.com/live/2ENkgcIYZQg?si=cz0SJg7cMJB2Nk9Z&t=1605](https://www.youtube.com/live/2ENkgcIYZQg?si=cz0SJg7cMJB2Nk9Z&t=1605)
+
 **Brennen** - for clarinet and electronics
 [https://soundcloud.com/muellmusik/brennen-recording-cbso-centre](https://soundcloud.com/muellmusik/brennen-recording-cbso-centre)
 
