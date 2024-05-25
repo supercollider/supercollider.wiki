@@ -340,6 +340,28 @@ Chain Reactions/Five Events [http://sampluta.com/compositionChainReactions.html]
 [https://electrocd.com/en/oeuvre/53036-une-promenade-improbable](https://electrocd.com/en/oeuvre/53036-une-promenade-improbable)
 [https://youtu.be/OCBW35y68Zs?feature=shared&t=3120](https://youtu.be/OCBW35y68Zs?feature=shared&t=3120)
 
+## Scott Wilson
+
+**Flame** - for violin, electronics and optional realtime video
+[https://vimeo.com/manage/videos/225849854](https://vimeo.com/manage/videos/225849854)
+
+**On the Impossibility of Reflection...** - for piano and electronics
+[https://youtu.be/d6iPWk_Upvo?si=_yTdboDlRU_30oRx](https://youtu.be/d6iPWk_Upvo?si=_yTdboDlRU_30oRx)
+
+**Music for Manic Machines** - for organ and electronics
+[https://vimeo.com/manage/videos/282360706](https://vimeo.com/manage/videos/282360706)
+
+**Broken Allegory** - for percussion and realtime electronics
+[https://soundcloud.com/muellmusik/broken-allegory](https://soundcloud.com/muellmusik/broken-allegory)
+
+**Brennen** - for clarinet and electronics
+[https://soundcloud.com/muellmusik/brennen-recording-cbso-centre](https://soundcloud.com/muellmusik/brennen-recording-cbso-centre)
+
+**Dark Matter** - for orchestra, electronics and video
+[https://www.youtube.com/watch?v=MMQMT41Mq98](https://www.youtube.com/watch?v=MMQMT41Mq98) (excerpt)
+
+https://scottwilson.ca
+
 ## Scott Worthington
 
 **Reflections** (2012), double bass and electronics
