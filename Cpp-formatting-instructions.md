@@ -40,6 +40,10 @@ integrate ClangFormat into your development workflow.
 Requirements
 ------------
 
+### Python
+**Python >= 3.6**: any version past 3.6 should work. To find out what version you have run `python --version`.
+
+### clang-format
 > [!WARNING]  
 > The supported version of `clang-format` is now version 14. These instructions need to be updated.
 >
@@ -62,9 +66,6 @@ Requirements
 > ```
 > or similar commands as described below.
 
-
-
-**Python >= 3.6**: any version past 3.6 should work. To find out what version you have run `python --version`.
 
 **ClangFormat v8.x.y**: from the LLVM website you can download either version [8.0.1](https://releases.llvm.org/download.html#8.0.1) or
 [8.0.0](https://releases.llvm.org/download.html#8.0.0). In the long term, we would like to not require an
