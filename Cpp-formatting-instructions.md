@@ -40,6 +40,30 @@ integrate ClangFormat into your development workflow.
 Requirements
 ------------
 
+> [!WARNING]  
+> The supported version of `clang-format` is now version 14. These instructions need to be updated.
+>
+> In the meantime, note there is no homebrew formula for `clang-format@14`, but can be installed with
+> 
+> ### macOS
+>
+> ```shell
+> brew install llvm@14
+> ln -s /usr/local/opt/llvm@14/bin/clang-format /usr/local/bin/clang-format
+> ```
+> Add to your `~/.zshrc` file
+> ```shell
+> export PATH="/opt/homebrew/opt/llvm@14/bin:$PATH"
+> export SC_CLANG_FORMAT_DIFF=/opt/homebrew/opt/llvm@14/share/clang/clang-format-diff.py
+> ```
+> Then you can format by running, from the _/build_ directory,
+> ```
+> python format.py
+> ```
+> or similar commands as described below.
+
+
+
 **Python >= 3.6**: any version past 3.6 should work. To find out what version you have run `python --version`.
 
 **ClangFormat v8.x.y**: from the LLVM website you can download either version [8.0.1](https://releases.llvm.org/download.html#8.0.1) or
