@@ -26,6 +26,7 @@ A directory of resources for contributing to the SuperCollider project.
     
 - [[Style guidelines: SuperCollider]]
 - [[Style guidelines: Cpp]]
+  + [[Pre‐commit]]
   + [[Cpp formatting instructions]]
 - [[Style guidelines: SCDocs]]
 - [[The wiki wiki]]
