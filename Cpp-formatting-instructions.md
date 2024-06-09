@@ -37,7 +37,8 @@ merge any change which violates our formatting standards.
 If you are contributing to SuperCollider and plan on working on C++ code, it is strongly recommended that you
 integrate ClangFormat into your development workflow.
 
-> See also [pre-commit](https://github.com/supercollider/supercollider/wiki/Pre%E2%80%90commit) to automatically apply any formatting when committing, which is the preferred way for most people.
+> [!TIP]
+> See also [pre-commit](https://github.com/supercollider/supercollider/wiki/Pre%E2%80%90commit) to automatically apply any formatting when committing, which is the preferred way.
 
 Requirements
 ------------
