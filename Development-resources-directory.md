@@ -35,6 +35,7 @@ A directory of development resources.
     
 - [[Style guidelines: SuperCollider]]
 - [[Style guidelines: Cpp]]
+  + [[Pre‐commit]]
   + [[Cpp formatting instructions]]
 - [[Style guidelines: SCDocs]]
 - [[The wiki wiki]]
