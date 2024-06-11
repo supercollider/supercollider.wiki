@@ -112,6 +112,18 @@ h); }
 
 After verifying that the changes by the formatter are good, the changes can be added to the staged files via `git add lang/LangSource/SC_LanguageConfig.cpp` and now, `git commit -m "this will work"` will succeed.
 
+## Run `pre-commit` on all files
+
+It may be necessary to verify all files within the repository, e.g. if there have been commits without proper formatting (e.g. turned off pre-commit) or to verify the state of the whole repository (which is done in CI).
+
+Normally it is possible to trigger such a run with `pre-commit run --all-files`, but for performance reasons it is necessary to additionally set the `FULL_CHECK` environment variable to enable C++ linting and formatting across all files (see https://github.com/supercollider/supercollider/pull/6344).
+
+The command to run a pre-commit check on all files is therefore
+
+```shell
+FULL_CHECK=1 pre-commit run --all-files
+```
+
 ## Uninstall
 
 It is possible to turn off pre-commit, but this does not lift the requirement to always provide properly formatted code which will be checked in the CI.
