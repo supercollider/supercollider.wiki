@@ -40,7 +40,7 @@ Additionally, pre-commit will also take care of setting up any necessary depende
 
 If these checks fail, or change the source code in any way, the commit will "fail" via pre-commit, and it will show which step failed.
 The formatting required to make the commit pass has been automatically applied by pre-commit.
-In order for the commit to pass, these changes need to be added by staging them with `git add'.
+In order for the commit to pass, these changes need to be added by staging them with `git add`.
 
 Once all checks of pre-commit succeed, the commit will be actually performed.
 
