@@ -2,6 +2,17 @@ SuperCollider uses [pre-commit](pre-commit.com) as a tool to manage the formatti
 Instead of [setting up the `clang-format` formatting chain](https://github.com/supercollider/supercollider/wiki/Cpp-formatting-instructions) manually by oneself, pre-commit allows to take care of the installation of the formatting dependencies and runs the formatting procedure before any code is committed.
 This makes committing not properly formatted code not possible.
 
+<!-- TOC start (generated with https://derlin.github.io/bitdowntoc/) -->
+
+- [Installation](#installation)
+- [Setup](#setup)
+- [Doing commits](#doing-commits)
+- [Example](#example)
+- [Run `pre-commit` on all files](#run-pre-commit-on-all-files)
+- [Uninstall](#uninstall)
+
+<!-- TOC end -->
+
 ## Installation
 
 pre-commit requires a Python 3 installation.
