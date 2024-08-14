@@ -57,7 +57,7 @@ When sclang starts up, it searches for files ending in the `.sc` extension. The 
 - If the `-a` command line option is NOT provided:
   - The Resource Directory, the System Extension Directory, and the User Extension Directory are included.
 - If the `-l` command line argument is passed, it is read as a YAML configuration file. This file can contain lists of paths to be included and excluded, in addition to (and potentially overriding) the default paths. Note that all relative paths are relative to the current working directory, not to the location of the YAML file.
-- If the `-l` command line argument is not passed, sclang looks for `<User Config Directory>/sc_lang_conf.yaml`. If that exists, then it contain additional paths to include and exclude.
+- If the `-l` command line argument is not passed, sclang looks for `<User Config Directory>/sc_lang_conf.yaml`. If that exists, then it contains additional paths to include and exclude.
 
 scsynth finds plugins
 ---------------------
