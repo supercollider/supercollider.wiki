@@ -1,6 +1,4 @@
-Work in progress document. Please add or correct info as you see fit.
-
-The following are parts of SuperCollider where path configuration coems into play:
+The following are parts of SuperCollider where path configuration comes into play:
 
 - scide finds the sclang executable.
 - scide finds its own configuration file.
