@@ -16,6 +16,7 @@ Content overview:
 * [Adding tests to the SCClassLibrary test suite](#adding-tests-to-the-scclasslibrary-test-suite)
 * [Examples](#examples)
 * [Continuous automatic red/green testing via guard\-sclang](#continuous-automatic-redgreen-testing-via-guard-sclang)
+* [Benchmarking test run times](#benchmarking-test-run-times)
 * [Resources](#resources)
 
 
@@ -734,6 +735,18 @@ Then start hacking on SuperCollider classes, and enjoy the immediate feedback!
 The mapping between implementation classes and test classes is defined in `tools/guard/Guardfile`.  This is currently by
 far from perfect, because it naively assumes a 1:1 mapping between class `Foo` and test class `TestFoo`.  However it
 should be easy to make it more intelligent, even if you don't know Ruby; please feel free to contribute improvements!
+
+
+## Benchmarking test run times
+
+There is a python script which automates the reports, it is located @ https://gist.github.com/capital-G/253bdb368345a63f5e1180c13a00234e. Select a run and obtain its "View raw logs URL" (by actually clicking on it, as the browser will then generate a URL which is only valid for a limited amount of time). Pass it as a parameter or set the URL as a variable - the script will generate two html files which can be pasted directly into GH.
+<details>
+<summary>How-to image</summary>
+<br>
+<img width=800 src="https://github.com/user-attachments/assets/04dcd7ca-bdf9-4a84-b903-ca7495a7185a"/>
+</details>
+
+
 
 Resources
 ---------
