@@ -1,6 +1,9 @@
 This page gives instructions for installing SuperCollider on Ubuntu and its derived distributions (e.g. Linux Mint, Elementary OS). It covers building and installing SuperCollider and the sc3-plugins from source.
 
 ## Building SuperCollider
+
+# Please note: this information is OUTDATED as of 2024.10.16. Please see https://github.com/supercollider/supercollider/blob/develop/README_LINUX.md for information on installing on Ubuntu.
+
 ### Packages you need
 You will need to install quite a few packages to build SuperCollider and the sc3-plugins. Below is a list of this software, along with the terminal commands to get it.
 ```
