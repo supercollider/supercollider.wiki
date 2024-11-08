@@ -89,7 +89,7 @@ Commas should have one space after, but not before.
 
 Semicolons should immediately follow the end of the statement, with no additional space.
 
-```
+```supercollider
 x = 3 + 5 ; // incorrect
 x = 3 + 5;  // correct
 
@@ -99,7 +99,7 @@ x = 3 + 5;  // correct
 
 When written on a single line, there should be no spaces inside parentheses `()`, square brackets `[]`, or argument list pipes `||`. Curly braces `{}` delimit functions, and should have exactly one space after the opening brace and one space before the closing brace. This includes having a space between `{` and the `|` that begins an argument list.
 
-```
+```supercollider
 // correct:
 a = f.value(10);
 b = [1, 2, 3];
@@ -128,7 +128,7 @@ The SuperCollider class library uses tabs for indentation.
 
 For all three bracket types, use [K&R indent style](https://en.wikipedia.org/wiki/Indent_style#K.26R). The open brace comes at the end of the first line, rather than on a separate line.
 
-```
+```supercollider
 // correct
 x = {
     y = y + 1;
@@ -151,7 +151,7 @@ x =
 
 `.` may be used either inline or multiline. Inline, don't put any space around it.
 
-```
+```supercollider
 // good:
 foo.value(bar)
 
@@ -162,7 +162,7 @@ foo . value(bar)
 
 In long chains of method calls on the same object, it may be beneficial to split the method call across two lines. The dot should be on the second line, not the first, and it should be indented one level. Don't put whitespace between the dot and the method name.
 
-```
+```supercollider
 Button()
     .states_([["blorp", nil, nil]])
     .action_({
@@ -182,7 +182,7 @@ The pipe-enclosed parameter list is used in most modern code, and mimics paramet
 
 Although the SuperCollider compiler will allow commas to be omitted in parameter lists, adding them makes for clearer code, especially when default arguments are provided.
 
-```
+```supercollider
 // good:
 x = { |foo = 3, bar = (4.dbamp)| /* ... */ };
 
@@ -202,7 +202,7 @@ This rule was discussed [here](https://github.com/supercollider/supercollider/is
 
 As explained in the previous rule, this is closer to conventional Smalltalk style and reads like a parameter list in C-family languages.
 
-```
+```supercollider
 // good:
 x = { |foo = 3, bar = 4|
     foo + bar;
@@ -229,7 +229,7 @@ Expressions that are followed by a semicolon suggest that another expression fol
 
 When code within a method or function changes frequently, missing semicolons may trip up the programmer as statements are reordered. A similar risk appears in methods where the last return statement is likely to be amended with further return cases. In those situations, it may make more sense to retain the final semicolon.
 
-```
+```supercollider
 ExampleClass {
     exampleMethod { |a, b|
         var c = a + b;
@@ -239,7 +239,7 @@ ExampleClass {
 
 ```
 
-```
+```supercollider
 f = { |a, b|
     var c = a + b;
     c.asString // semicolon omitted here marks this as the intended return value
@@ -258,7 +258,7 @@ This rule was discussed [here](https://github.com/supercollider/supercollider/is
 
 Each element should be on a separate line:
 
-```
+```supercollider
 x = [
     "foo",
     "bar",
@@ -277,7 +277,7 @@ x = [
 
 Especially in control-flow methods like `do`, `if`, `for`, `case`, `switch`, and `while`:
 
-```
+```supercollider
 // wrong
 if(c, { "true".postln }, { "false".postln });
 
