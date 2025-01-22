@@ -3,8 +3,9 @@ S3 Build Hosting
 
 Builds of all commits to branches on the main project repository are uploaded to Amazon's S3 hosting service. This means that commits in Pull Requests are often not uploaded, which is the case if they originate from other respositories (i.e. forks). These builds are available for macOS, Windows x86, and Windows x86-64. To download the latest build of a branch named `topic/foo`, the URLs are of the form:
 
-* http://supercollider.s3.amazonaws.com/builds/supercollider/supercollider/osx/topic/foo-latest.html
-* http://supercollider.s3.amazonaws.com/builds/supercollider/supercollider/win32/topicfoo-latest.html
+* http://supercollider.s3.amazonaws.com/builds/supercollider/supercollider/macos-x64/topic/foo-latest.html
+* http://supercollider.s3.amazonaws.com/builds/supercollider/supercollider/macos-arm/topic/foo-latest.html
+* ~~http://supercollider.s3.amazonaws.com/builds/supercollider/supercollider/win32/topicfoo-latest.html~~
 * http://supercollider.s3.amazonaws.com/builds/supercollider/supercollider/win64/topicfoo-latest.html
 
 Note that for the Windows builds only, the branch name is stripped of forward slashes.
@@ -69,5 +70,7 @@ TODO
 qpm Test Runner
 ---------------
 
-qpm is a Python-based Quarks package manager and test runner for SuperCollider. It is used by our CI services to run the
-SuperCollider-based test suite. See https://github.com/supercollider/qpm for more information.
+~~qpm is a Python-based Quarks package manager and test runner for SuperCollider. It is used by our CI services to run the
+SuperCollider-based test suite. See https://github.com/supercollider/qpm for more information.~~
+
+As of 2024, tests are run directly in sclang using a bash script and qpm is not used anymore.
