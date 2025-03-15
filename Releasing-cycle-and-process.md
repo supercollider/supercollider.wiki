@@ -38,8 +38,8 @@ After a release branch is created, any new PRs reviewed and merged into the `dev
 ### `main` Release
 
 - In the `3.13` branch, bump up the version in `SCVersion.txt` to 3.13.0.
+- Update the release history in `CHANGELOG.md`.
 - Copy the changelog again and convert it to schelp if there were any new changes.
-- Update the release history in `README.md`.
 - `3.13` is merged into `main`.
 - The release is tagged in git as "Version-3.13.0". *Unlike the pre-releases, the branch is* `main`*.*
 - `main` I merged into `develop`.
