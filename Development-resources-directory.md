@@ -10,7 +10,6 @@ A directory of development resources.
 ### Releasing
 
 - [[Releasing cycle and process]]
-- [[3.13 Changelog Notes]]
 - [[macOS signing and notarization]]
 
 
