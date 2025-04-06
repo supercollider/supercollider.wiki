@@ -5,7 +5,7 @@ Present: MarcinP (@dyfer), TedM, JamesS (@jrsurge), Christophe, YannI, MikeMcC, 
 
 ## PRs/Issues discussed
 
-## [_Council_ structure](https://scsynth.org/t/move-supercollider-development-into-a-council-structure/11365)
+### [_Council_ structure](https://scsynth.org/t/move-supercollider-development-into-a-council-structure/11365)
 
 * Dennis will post a finalized list on GitHub wiki
 * We will try [GitHub Code Owners](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners) to automatically figure out who needs to review PRs (see ToDos)
