@@ -1,3 +1,77 @@
+2025-04-06
+==========
+
+Present: MarcinP (@dyfer), TedM, JamesS (@jrsurge), Christophe, YannI, MikeMcC, DennisS (@capital-g), JordanH, Tobias (@HotwheelsSisyphus/girthrub), Gianluca (@elgiano), MichaelW (@cdbzb), ChristofR (@Spacechild1), Simon
+
+## PRs/Issues discussed
+
+## [_Council_ structure](https://scsynth.org/t/move-supercollider-development-into-a-council-structure/11365)
+
+* Dennis will post a finalized list on GitHub wiki
+* We will try [GitHub Code Owners](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners) to automatically figure out who needs to review PRs (see ToDos)
+* Assigning PRs: We don't assign to other people, but self assigning is welcome
+    * It is okay to ping people to get their attention, but teams should be pinged before people
+* Merging procedure:
+    * currently: at least one approval, a different person merges
+    * current merge procedure can continue as-is - council people can step up if PR gets stalled or manage a discussion in case of conflicts. 
+    * with the council structure:
+        * ppl responible for saying yay/nay on a give issue if the issue is stalled
+        * big changes still need to be discussed with community
+* Marcin added Ted Moore to the SC GitHub team and added Tobias (@HotwheelsSisyphus) and Ted (@tedmoore) to the wiki team as well.
+
+
+### RFCs
+
+We decided to deprecate this procedure - so please do not create or request any new RFCs from now on.
+
+The repo will be kept open for now in order to progress on the still open RFCs.
+
+A proposal by James
+> I'd urge us to move towards Architectural Decision Records (ADR) coming out of the councils - "here's what we've decided and why", rather than "here's what we might like to do"
+
+### [Add wasm build of scsynth #6569](https://github.com/supercollider/supercollider/pull/6569)
+
+Consensus that web browsers are a desirable "first party" platform. Although this is in an beta state (e.g. no file access yet) and using some deprecated API (which Dennis wants to rewrite at some point), this PR will move on by getting a review from James.
+
+### [SCDocs styleguide](https://scsynth.org/t/schelp-style-guidelines-discussion-coordination-thread/11285)
+
+The docs team will finalize the styleguide with their preferences (e.g. there could be a dedicated meeting for this).
+I final "go" for sticking to this from now on could be voted in the next dev meeting.
+
+### [Plugin code refactoring and small fixes #6681](https://github.com/supercollider/supercollider/pull/6681)
+
+Christof requested a review as this is a crucial steps towards the resompling/reblocking feature (which will be part of a 3.15 release).
+
+Has now already been merged.
+
+### [3.14 release #6579](https://github.com/supercollider/supercollider/issues/6579)
+
+* release 3.14 without plugin api changes
+* "quickly" do 3.15 with all the breaking API changes
+
+### Forum / Wiki
+
+We would like to rely more on the forum and move e.g. the GitHub wiki towards the discourse forum (see https://meta.discourse.org/t/editing-and-creating-wiki-posts/30801).
+
+On the other hand there are concerns about the longevity of the forum regarding ownership, backups and financial resources - see https://scsynth.org/t/if-you-value-this-site-please-support-it/10374.
+Maybe some more transparency or some structure can help to share the responsibilities here.
+Before there is a clearer picture about it the Wiki will stay at GitHub.
+
+## ToDos
+
+* [x] Dennis: Put James S and Marcin into GH organization structure
+* [ ] Dennis: Write a final version about "council" structure, will be posted in the Wiki (maybe this will become obsolete once the codeowners thing is implemented?)
+* [ ] Dennis: Create a [CodeOwners file](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners) according to the council structure
+* [ ] ?: Setup GitHub (sub)-teams according to the council structure document
+* [ ] ?: Create a forum topic for each council?
+* [ ] Dennis: Organize next meeting in around 2 weeks via the forum 
+
+## Topics for next meetings
+
+* Re-evaluate the permission structure of GitHub
+* Should we look into creating some kind of legal entity? This would allow to share access to resources such as paying bills for domains, servers and dev certificates
+
+
 2023-12-17
 ==========
 
