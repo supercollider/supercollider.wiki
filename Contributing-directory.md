@@ -3,12 +3,12 @@ A directory of resources for contributing to the SuperCollider project.
 
 ### Common references
 
+- [[Council structure]]
 - [[How to contribute to SuperCollider]]
 - [[Reporting bugs, issues, feature requests]]
 - [[Creating pull requests]]
   - [[Rebasing a PR]]
   - [Commit message format](https://github.com/supercollider/supercollider/wiki/Creating-Pull-Requests#git-commit-message-format)
-
 
 ### Workflow
 
