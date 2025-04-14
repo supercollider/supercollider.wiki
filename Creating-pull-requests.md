@@ -37,7 +37,7 @@ The review of PRs is sped up tremendously by concise and well-structured PRs.
 
 ## Before making changes
 
-- If the changes are multifaceted or potentially contentious, consider whether it’s appropriate to first submit a [Request for Comments (RFC)](https://github.com/supercollider/rfcs) to discuss different approaches, side effects, or the implementation details.
+- If the changes are multifaceted or potentially contentious, consider whether it’s appropriate to first submit an Issue to discuss different approaches, side effects, or the implementation details.
 - See [Setting Up Your Development Environment](https://github.com/supercollider/supercollider/wiki/Setting-up-your-development-environment), to make sure you have a working and updated fork of SuperCollider's source code. Then you can create a fresh new branch for your contribution.
 - Familiarize yourself with the Review Process so you know what to expect after submitting your PR.
 
