@@ -100,7 +100,7 @@ currently empty
 ### Documentation
 
 * [tedmoore](https://github.com/tedmoore/)
-* ? (girthrub)
+* [HotwheelsSisyphus](https://github.com/HotwheelsSisyphus) (girthrub)
 
 
 ## FAQ
