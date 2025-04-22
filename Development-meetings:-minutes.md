@@ -1,3 +1,76 @@
+2025-04-22
+==========
+
+In attendance:
+Dennis, Jordan, Simon, Michael, Gianluca, Marcin, Christof
+
+## 3.14 release
+
+PRs must be merged by 2025-05-31 in order to be included for 3.14.0.
+
+"RC0" will be created after this date in a joint effort - probably by Marcin and Dennis?
+
+3.15.0 RC0 is estimated to follow approx 6 months after 3.14.0 release.
+This is only a realy rough estimate.
+
+## Discussed PRs
+
+### [ ClassLib: fix and refactor SynthDef compiler #6405 ](https://github.com/supercollider/supercollider/pull/6405)
+
+* Needs rebasing
+* Call for testing
+* Added to 3.14 milestone
+
+### Trigger UGen init changes (no PR yet)
+
+* Discussion on how to handle changed functionality
+* Seems to be part of 3.15.0
+* Elgiano is working on it, maybe co-ordinate efforts with Mike (@mtmccrea)
+
+### [Sclang sometimes doesn't load default library paths [Windows]](https://github.com/supercollider/supercollider/issues/6743) (Issue)
+
+* One in twenty runs fails to load the class library
+* Marcin has a branch to inspect the problem @ https://github.com/dyfer/supercollider/commits/windowsTests/
+* Server PID is not matching in sclang with the one in taks manager
+  * Christof: PID is the one of the console which spawns scsynth
+  * Christof wants to take a look to spawn this properly
+
+### [Use boost program options for sclang CLI options #6640](https://github.com/supercollider/supercollider/pull/6640)
+
+* Merged
+
+### [Fix boost thread on clang17 #6733](https://github.com/supercollider/supercollider/pull/6733)
+
+* Try to get rid of boost thread
+* NovaTT is still relying on nova-tt, so maybe this need to be fixed up/down-stream
+* Merged
+
+### [PathName vs String #6755](https://github.com/supercollider/supercollider/pull/6755)
+
+* Python moved away from strings to Path - let's check whether we should also maybe stick to PathName instead of moving away to String
+* ToDo: Dennis will write a comment trying to figure out if the python-moving-from-string-to-path would also be sensible for sclang and discuss this w/ Alberto - see <https://docs.python.org/3/library/pathlib.html> and <https://medium.com/@guandika8/stop-representing-file-paths-in-python-using-strings-8312791f10f>
+
+### [3.14 release issue comment by prko](https://github.com/supercollider/supercollider/issues/6579#issuecomment-2561466383)
+
+See <https://github.com/supercollider/supercollider/issues/6579#issuecomment-2822336956>.
+
+### [CoreAudio: try setting sample rate of input device when input and output sample rates are mismatched #6717](https://github.com/supercollider/supercollider/pull/6717)
+
+* Hugely annoying - seems to be the way to go
+* Dennis: Wants to verify if a running recording in reaper adds an artifact
+* Marcin: Follow the input instead of the output to not affect a running recording?
+
+### [added checkInputs method to ToggleFF #6051](https://github.com/supercollider/supercollider/pull/6051)
+
+There will be a comment to further discuss this.
+Also there will be a PR which superseds this.
+
+---
+
+Next meeting is in approx 2 weeks.
+
+
+
 2025-04-06
 ==========
 
