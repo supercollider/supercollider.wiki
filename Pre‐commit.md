@@ -15,7 +15,7 @@ This makes committing not properly formatted code not possible.
 
 ## Installation
 
-pre-commit requires a Python 3 installation.
+`pre-commit` requires a Python 3 installation.
 The Python package manager `pip` can then be used to install pre-commit system-wide via
 
 ```shell
@@ -25,7 +25,8 @@ pip3 install pre-commit
 pip install pre-commit
 ```
 
-On macOS with Homebrew installation of Python3, installing pip packages system-wide is disabled by default. However, pre-commit is available as a separate Homebrew formula, so on macOS you can install pre-commit with:
+On macOS with Homebrew installation of Python3, installing pip packages system-wide is disabled by default. 
+However, `pre-commit` is available as a separate Homebrew formula, so on macOS you can install pre-commit with:
 ```shell
 brew install pre-commit
 ```
