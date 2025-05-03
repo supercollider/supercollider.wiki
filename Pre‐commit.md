@@ -25,6 +25,11 @@ pip3 install pre-commit
 pip install pre-commit
 ```
 
+On macOS with Homebrew installation of Python3, installing pip packages system-wide is disabled by default. However, pre-commit is available as a separate Homebrew formula, so on macOS you can install pre-commit with:
+```shell
+brew install pre-commit
+```
+
 After installation, pre-commit should be available as a command.
 
 ```shell
