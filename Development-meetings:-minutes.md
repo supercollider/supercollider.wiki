@@ -1,3 +1,80 @@
+2025-05-06
+==========
+
+Attendes: MarcinP/dyfer, Tobias/HotwheelsSisyphus/girthrub, Simon (Dindoleon), elgiano, Sten Ternström, dscheiba/capital-G, christof ressi/spacechild1, Julian/telephon
+
+## Towards 3.14
+
+=> Please take a look at the dev-board @ https://github.com/orgs/supercollider/projects/2 to see for open tasks for the 3.14 release
+We will also deprecate GitHub milestone in favor of projects - please use them exclusively from now on.
+
+### Triaging doc PRs for 3.14
+
+* [x] https://github.com/supercollider/supercollider/pull/5898 => skipped for now b/c too huge...
+* [x] https://github.com/supercollider/supercollider/pull/6026 => tobias will take this over
+* [x] https://github.com/supercollider/supercollider/pull/6253 => elgiano will take care of this
+* [x] https://github.com/supercollider/supercollider/pull/6385 => tobias will take care of this
+* [x] https://github.com/supercollider/supercollider/pull/6643 => dennis will take care of this
+* [x] https://github.com/supercollider/supercollider/pull/6536 => julian needs to respond
+* [x] https://github.com/supercollider/supercollider/pull/6527 => jordan needs to respond
+* [x] https://github.com/supercollider/supercollider/pull/6676 => pinged
+* [x] https://github.com/supercollider/supercollider/pull/6787 => waiting for response
+* [x] https://github.com/supercollider/supercollider/pull/6795 => pinged michael
+* [x] https://github.com/supercollider/supercollider/pull/6751 => pinged redFrik for rebase, ready to be merged
+
+
+## Other PRs to discuss
+
+from elgiano:
+- [x] https://github.com/supercollider/supercollider/pull/6816 (trigger ugen small breaking change)
+    - [ ] discussion on providing old behavior for affected plugins with fixed first sample
+    - [ ] Would be great if we obtain a `.schelp` files for documenting what has been changed and how to get old behavior working
+    - elgiano: note that I added commit messages that explain each change
+- [x] https://github.com/supercollider/supercollider/pull/5923 (need re-review from capitalG? just ping) => will get a review by dennis!
+- [x] https://github.com/supercollider/supercollider/pull/6762 (scide, needs review but from whom?) => gets review from dennis
+- [x] https://github.com/supercollider/supercollider/pull/6699
+    - [ ] add a changelog entry
+    - [ ] remove modOld?
+
+
+from Marcin (@dyfer):
+
+- [x] https://github.com/supercollider/supercollider/pull/6781 => Gets rebased by Marcin and then merged by Dennis
+- [x] https://github.com/supercollider/supercollider/pull/6817
+    - [ ] Marcin updates to new syntax, afterwards ready to be merged
+    - [ ] Marcin will file an issue re: new Qt syntax
+- [x] https://github.com/supercollider/supercollider/pull/6717
+    - [ ] Marcin will ping James MC about a way to change the SR w/o waiting in the code
+    - [ ] Compare to the implementation on SuperNova/PortAudio?
+    - [ ] Marcin will re-write it so the device will be requested/opened with the SR explictily
+- [ ] https://github.com/supercollider/supercollider/pull/6738 -> not discussed
+- [x] https://github.com/supercollider/supercollider/issues/6401 - Marcin will provide a "bad implementation" fix (better than no fix)
+
+from Dennis
+
+- [x] https://github.com/supercollider/supercollider/pull/6755 => Go for Path object, see https://github.com/supercollider/supercollider/pull/6755#issuecomment-2855904794>
+- [ ] https://github.com/supercollider/supercollider/pull/6615 => not discussed - candidate for 3.14?
+- [ ] https://github.com/supercollider/supercollider/issues/6349 => not discussed - seems like a useful addition for 3.14?
+
+## Doc styleguide
+
+=> Not discussed, postponed
+
+## Council structure/teams
+
+=> Not discussed, postponed
+
+## Marcin's thoughts on help browser
+
+=> Not discussed, postponed
+
+
+## Next meeting
+
+Next meeting will be happening in two weeks, stay tuned for a voting thread on the date.
+
+As the deadline for 3.14 (2025-05-31) reaches closer, we want to have an additional dev-meeting in 3 weeks as well.
+
 2025-04-22
 ==========
 
