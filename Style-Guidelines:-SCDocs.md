@@ -11,13 +11,14 @@ These are guidelines, not rules set in stone. That is, the purpose is to clarify
 ### Text formatting (as seen by HelpBrowser user) and spelling
 * If possible, documentation should be written so non-native speakers of English can understand it easily, using simple words and phrasing. If you are unsure about your formulations, do not hesitate to ask for help during the PR review. Requests for help on language are very welcome.
 * [American spelling]() is preferred.
+* Use sentence case (first letter of sentence is capitalized) even in grammatically incomplete sentences, such as "Returns the square root."
 * If unsure, personal pronouns should be the non-binary they.
 * SuperCollider’s documentation follows standard grammar specifications. For example, sentences should start with a capital letter and end with a period.
-* When referring to classes, use capitalisation to help distinguish between discussing a class, and a common word. For example, “the class Function” makes it clear that we’re talking about the class called Function.
+* When referring to classes, use capitalization to help distinguish between discussing a class, and a common word. For example, “the class Function” makes it clear that we’re talking about the class called Function.
 *  Link mentions of classes to their help files (link::Classes/AbstractFunction::) as much as possible; similarly for methods. If a class or method is mentioned many times in one paragraph, it is ok to link only the first appearance. These links can help disambiguate meanings and lead to quicker understanding.
 * When mentioning methods of classes external to the helpfile, include the respective class name; when mentioning methods of the class you are documenting, omit the class name. (E.g., in a helpfile for `Function`, you would write `.fork`, but in a helpfile for any other class, you would write `Function.fork`) 
 * External references should at least include an author and year of publication (or url and last update of website). When referencing external sources, you can use any citation format you want, but the _Chicago Manual of Style_  format is preferred.[^1]
-* When writing method (or argument) descriptions, assume that the method is the subject of a declarative sentence, as in “.squared returns the square of a number.”.
+* When writing method (or argument) descriptions, assume that the method is the subject of a declarative sentence, as in “.squared returns the square of a number.”
 * When relevant, use terms and concepts from the Glossary. For example, a common phrase used in SuperCollider is “this parameter cannot be modulated” (referring to a Ugen parameter which cannot be modulated after Synth initialization) ([see Glossary entry]()).
 
 
@@ -34,7 +35,7 @@ Issues to settle at a later stage:
 ### Argument specification
 * Use the tags argument:: and returns:: to document these items. Don’t describe these in the method description body (after method:: ).
 * All arguments should be documented (as specified in this document). If language would be duplicated in various places in one document, it is ok to point a reader to other places (for example an instance method `freq_` might tell the reader to see the specification for the `freq` parameter in the class method `*new`).
-* A return value should always be documented, even if it is `nil`. When appropriate, include the expected type and range.
+* Return values that differ from the default (`this`) should be documented.
 * Names of arguments should be highlighted in the text using the code:: tag.
 * For common arguments (such as `freq`, `phase`, `amp`, etc.), consult and consider using the descriptions from the [SCDoc Template File]() to encourage consistency and clarity.
 * If an argument is used to specify one of multiple options (for example `Env`’s `curve` argument), a table should be used to associate the argument with its result. For guidance on building a table, see the [SCDoc Template File]().
@@ -43,6 +44,8 @@ Issues to settle at a later stage:
 * Clearly document when certain values may cause instability, artifacts, or unexpected behavior (clicks, very loud sounds, etc.).
 
 ### Text Formatting (as seen by contributors, not HelpBrowser users).
+
+Also see [SCDocSyntax](https://dev.docs.supercollider.online/Reference/SCDocSyntax.html) and [Writing Help](https://dev.docs.supercollider.online/Guides/WritingHelp.html).
 
 #### Blank lines and indentation:
 
@@ -58,12 +61,15 @@ Issues to settle at a later stage:
 * When writing mathematical formulas, you can include KaTex formatting via the math:: tag, but this is not necessary; use whatever notation you feel most comfortable with. (For more information on using the math:: tag see the [SCDoc Template File]())
 
 ##### Single line tags
-(This concerns the `title, summary, categories, description, arguments, …`. tags. [LIST TO BE COMPLETED])
-* Single-line tags: Place a space between the tag and the following text.
 
-Example: 
+* Single-line tags: Place a space between the tag and the following text.
+* Some section tags (section::, subsection::, argument::) are followed by text that will serve as a heading, others (description::, examples::) do not. Consider this example:
+
 ```
-description:: A sentence that describes something else. 
+section:: This text will serve as a heading.
+
+description:: 
+This text is the body of the description, not the heading.
 ```
 
 ##### Header tags:
