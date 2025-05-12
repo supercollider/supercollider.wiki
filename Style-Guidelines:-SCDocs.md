@@ -16,7 +16,7 @@ These are guidelines, not rules set in stone. That is, the purpose is to clarify
 * When referring to classes, use capitalisation to help distinguish between discussing a class, and a common word. For example, “the class Function” makes it clear that we’re talking about the class called Function.
 *  Link mentions of classes to their help files (link::Classes/AbstractFunction::) as much as possible; similarly for methods. If a class or method is mentioned many times in one paragraph, it is ok to link only the first appearance. These links can help disambiguate meanings and lead to quicker understanding.
 * When mentioning methods of classes external to the helpfile, include the respective class name; when mentioning methods of the class you are documenting, omit the class name. (E.g., in a helpfile for `Function`, you would write `.fork`, but in a helpfile for any other class, you would write `Function.fork`) 
-* When referencing external sources, you can use any citation format you want, but the _Chicago Manual of Style_  format is preferred.[^1]
+* External references should at least include an author and year of publication (or url and last update of website). When referencing external sources, you can use any citation format you want, but the _Chicago Manual of Style_  format is preferred.[^1]
 * When writing method (or argument) descriptions, assume that the method is the subject of a declarative sentence, as in “.squared returns the square of a number.”.
 * When relevant, use terms and concepts from the Glossary. For example, a common phrase used in SuperCollider is “this parameter cannot be modulated” (referring to a Ugen parameter which cannot be modulated after Synth initialization) ([see Glossary entry]()).
 
