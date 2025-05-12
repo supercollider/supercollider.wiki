@@ -19,6 +19,7 @@ A directory of resources for contributing to the SuperCollider project.
 - [[Generating crash reports]]
 - [[Setting up your development environment]]
 - [[Setting up the IDE for easy contribution]]
+- [[VSCode setup]]
 - [[Unit testing guide]]
 
 
