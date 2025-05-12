@@ -11,6 +11,7 @@ This guide assumes that
 
 * VSCode is installed
 * SuperCollider git repository has been cloned to a local directory (e.g. `~/git/supercollider`). Please check if it has been cloned recursively, as otherwise the build process will fail.
+  > The repository needs to include the commit https://github.com/supercollider/supercollider/commit/2a84e685efe65714ed2f53b4ebd28bff3934b628 , which is included from 3.14 onwards
 * All build dependencies for SuperCollider are present on the system (see respective `README` for the used platform)
 
 ## Open VSCode and setup extensions
