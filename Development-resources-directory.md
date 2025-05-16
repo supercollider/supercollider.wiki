@@ -46,6 +46,8 @@ A directory of development resources.
 - [[Development meetings: minutes]]
 - [[Development meetings: procedure and templates]]
 
+### Rescources
+- [[Plugins development]]
 
 ### Miscellaneous dev notes
 
