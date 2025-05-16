@@ -4,6 +4,7 @@ Plugins are dynamically loaded libraries (DLLs) written in C++.
 The official [SuperCollider Book](https://mitpress.mit.edu/books/supercollider-book) has a chapter `Writing Unit Generator Plug-ins` by Dan Stowell.
 
 A tutorial on how to write C++ plugins can be found on the forums:
-- An example [Mixer UGen](https://github.com/capital-G/ExampleUGen/tree/main) with emphasis on the full VSCode development workflow
-- An example [Ramp UGen](https://scsynth.org/t/tutorial-supercollider-server-plugins-in-c/3449),
+- an example [Mixer UGen](https://github.com/capital-G/ExampleUGen/tree/main) with emphasis on the full VSCode development workflow
+- an example [Ramp UGen](https://scsynth.org/t/tutorial-supercollider-server-plugins-in-c/3449)
+
 both of which emphasize use of native C++ classes over the C-with-classes approach.
