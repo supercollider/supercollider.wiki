@@ -1,3 +1,57 @@
+2025-05-21
+==========
+
+Attendees: 
+Dennis (capitalG), Gianluca (elgiano), Scott (scztt), Marcin (dyfer), Jordan (JordanHendersonMusic)
+
+Next meeting will be already happening __next week__ (see https://scsynth.org/t/development-meetings-scheduling-polls/234/120?u=dscheiba for voting) where we will try to finalize all outstanding PRs for 3.14 so we can create a release candidate <3
+
+All PRs/Issues regarding the new kwargs functionality should become part of 3.14 release so this feature doesn't get introduced incremently across releases, so there should be an emphasis on those.
+
+Take a look @ https://github.com/orgs/supercollider/projects/2 for outstanding issues/tasks/PRs for 3.14
+
+## Discussed PRs
+
+* [x] https://github.com/supercollider/supercollider/issues/6853 => `ServerTreeView` should be renamed to `NodeTreeView` in order to not create confusion with the existing class `ServerTree` => https://github.com/supercollider/supercollider/issues/6853#issuecomment-2898707494
+    * [ ] dyfer will create a PR to rename it
+* [x] Overview of the future package manager (Dennis and Scott)
+* [x] Council structure
+    * [ ] The council structure should be represented as GitHub teams for the SC repository - this allows to rework repo-permissions and also mentions of the team in review
+    * [ ] dyfer will create a GH teams according to https://github.com/supercollider/supercollider/wiki/Council-structure, where e.g. `Windows` would become `windows`
+    * [ ] The permissions of the current GH users who are not in those teams wyll be afterwards reviewed in a future dev meeting
+    * [ ] capital-g will create a CODEOWENRS file accordingly
+* [x] https://github.com/supercollider/supercollider/pull/6865 merged
+* [x] https://github.com/supercollider/supercollider/pull/6858
+    * [ ] scztt will give this a review and if everything is okay this can be merged
+    * [ ] Maybe consider https://github.com/boostorg/process/blob/develop/src/windows/default_launcher.cpp#L41 as a source for a good implementation
+    * [ ] Nice to have: writing tests for this - maybe a C++ unit test would be great for this :)
+* [x] https://github.com/supercollider/supercollider/pull/6849 => Can probably be the source of hanging-server bugs on windows b/c how scsynth is spawned regarding sub-processes. This PR tries to unify behavior across all platforms.
+    * [ ] elgiano will take a look at how processes can be killed recursively on linux
+* [x] https://github.com/supercollider/supercollider/pull/6835
+    * [ ] elgiano will check if the proposed new proposed default build flags will create problems with scnvim - if not, this will be approved
+* [x] https://github.com/supercollider/supercollider/pull/6827
+    * [ ] Minor review comment from scztt - dyfer will adjust the code accordingly, afterwards it will be merged by scztt
+* [x] https://github.com/supercollider/supercollider/pull/6800 => rather complex b/c an existing OSC endpoint will change a bit - sclang is fine but maybe other language implementations could create problems?
+* [x] https://github.com/supercollider/supercollider/pull/6786
+    * [ ] Jordan may provide a faster implementation through a primitive
+    * [ ] Jordan provides a final review and will merge it
+* [x] https://github.com/supercollider/supercollider/pull/6762
+    * [ ] dyfer will test this on windows and afterwards it can be merged
+* [x] https://github.com/supercollider/supercollider/pull/6717
+    * [ ] tricky in regards when using bluetooth devices b/c in this case the input sample rate w/ 22 kHz - this can create problems for people who can't spot a 22 kHz output sample rate
+    * [ ] Reaper doesn't seem to fix the input sample rate which could create problems - dyfer will reach out to the reaper team and ask them if they could put the device into exclusive mode in order to not allow for sample rate changes
+    * [ ] add some warning when this is happening
+    * [ ] will be changed to use the output sample rate
+* [x] https://github.com/supercollider/supercollider/pull/5923
+    * [ ] dennis will review this
+* [x] https://github.com/supercollider/supercollider/issues/6349
+    * [ ] scztt will take a look at this <3
+* [x] dennis will re-write the "my items" view on the 3.14 project page
+* [x] Maybe organize a release party/stream for 3.14.0 w/ some small performances?
+* [ ] Marcin’s thoughts on help browser (postponed once again :/)
+* [ ] Doc styleguide (postponed)
+
+
 2025-05-06
 ==========
 
