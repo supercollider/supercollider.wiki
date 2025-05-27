@@ -90,7 +90,7 @@ Ideally we aim for **3-4 months** though it can extend to **6+ months**. The tim
 
 The [changelog](https://github.com/supercollider/supercollider/wiki/Changelog) documents the publicly visible changes since the most recent SuperCollider release. A change is worth putting in the log if it affects users, such as breaking changes (of course), new features, and bug fixes. Significant refactors should also be logged to identify areas that should be tested, and to help locate the culprit in case of breakage. Documentation edits generally shouldn't be on this list, but major overhauls and expansions may be appropriate.
 
-The website [Keep a CHANGELOG](http://keepa[changelog](https://github.com/supercollider/supercollider/wiki/Changelog).com/en/0.3.0/) is a major inspiration for the organization of the changelog. Changes to each component of SuperCollider are subdivided into Added, Changed, Deprecated, Removed, Fixed, and Security, in that order.
+The website [Keep a CHANGELOG](https://keepachangelog.com/) is a major inspiration for the organization of the changelog. Changes to each component of SuperCollider are subdivided into Added, Changed, Deprecated, Removed, Fixed, and Security, in that order.
 
 Please provide the link to the PR with every entry in the changelog for easy navigation.
 
