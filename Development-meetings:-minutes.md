@@ -1,3 +1,41 @@
+2025-05-28 - the road to 3.14
+=============================
+
+Attendees:
+Jordan, girthrub, Dennis, Ted Moore, spacechild1
+
+## Discussed PRs
+
+* [x] https://github.com/supercollider/supercollider/pull/6891 => merged
+* [x] https://github.com/supercollider/supercollider/pull/6732 => Waiting on comment of @spacechild1 => does not break the ABI, therfore will be merged after merge conflict has been resolved
+* [x] https://github.com/supercollider/supercollider/pull/6840 => Comment from scztt will be applied, afterwards this can be merged
+* [x] https://github.com/supercollider/supercollider/pull/6896 => Flag `continue-on-error` will be set => will be revisited in 10 minutes => works as expected, will be therefore merged
+* [x] https://github.com/supercollider/supercollider/pull/6888 => Ping scztt to fix the PR (formatting issues and do not print audio devices). If scztt does not reply by the deadline of 3.14, it will be "taken over" by dennis
+* [x] https://github.com/supercollider/supercollider/pull/6849 => marcin pinged elgiano
+* [x] https://github.com/supercollider/supercollider/pull/6834 => Rather urgent => Either the fix will be finished by the deadline or we will revert the previous commit which introduced the bug
+* [x] https://github.com/supercollider/supercollider/pull/6833 / https://github.com/supercollider/supercollider/pull/6822 => pinged elgiano and mtmccrea
+* [x] https://github.com/supercollider/supercollider/pull/6786 => will be merged
+* [x] https://github.com/supercollider/supercollider/pull/6785 => will get an additional review by dennis who will merge it if everything is fine
+* [x] https://github.com/supercollider/supercollider/pull/6760 => pinged elgiano and mtmccrea
+* [x] https://github.com/supercollider/supercollider/pull/6738 => has currently no priority for 3.14
+* [x] https://github.com/supercollider/supercollider/pull/6699 => Settled for `modSeaside` - for sclang and for the C++ implementation (add a comment that this is the old mod behavior)
+* [x] https://github.com/supercollider/supercollider/pull/6671 => spacechild1 will ask scztt why it is necessary to hard `exit(-1)` here and throwing a runtime error would not be sufficient to kill the language
+* [x] https://github.com/supercollider/supercollider/pull/6365 => Will be merged after 3.14 has been released. Even if a review can not be obtained this will be merged!
+* [x] https://github.com/supercollider/supercollider/pull/6642 => Deprecation will be pushed to 3.15
+* [x] https://github.com/supercollider/supercollider/pull/6615 => Primitives will be included after 3.14, but SC class library code will be developed in a Quark in order to have quicker iterations in the sclang side. Maybe it would be possible to instead go for a C-API/FFI implementation so we have "Primitive extensions for sclang". Either expose interpreter mechanics (like in Python) vs lua-approach which exposes the stack based approach (keeps internal access to objects)
+* [x] https://github.com/supercollider/supercollider/issues/6040 => spacechild1 knows what would be a good way to implement this - maybe he will kindly provide a PR, although others should do the testing
+* [x] https://github.com/supercollider/supercollider/pull/6261 => Will be rewritten with 64 bit in order to increase the limit
+
+
+## 3.14 release procedure
+
+Marcin and Dennis will communicate in the forum dev-chat a final deadline (which will be between 2025-06-03 and 2025-06-08) by which all PRs have to be merged for making it into 3.14.
+
+After the deadline we will publish the first release candidate (RC) to the public.
+If no bugs can be found within one week, this will become the official release.
+If bugs are found, we need to do another RC (recursively) until we hit the base condition of no bugs.
+
+
 2025-05-21
 ==========
 
