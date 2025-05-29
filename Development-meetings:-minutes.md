@@ -2,7 +2,7 @@
 =============================
 
 Attendees:
-Jordan, girthrub, Dennis, Ted Moore, spacechild1
+Jordan, girthrub, Dennis, Ted Moore, Marcin, spacechild1
 
 ## Discussed PRs
 
