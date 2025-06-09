@@ -7,6 +7,8 @@
 
 These are guidelines, not rules set in stone. That is, the purpose is to clarify expectations, and provide templates; they should ultimately make contribution less complicated, not more complicated.
 
+***
+
 
 ### Text formatting (as seen by HelpBrowser user) and spelling
 * If possible, documentation should be written so non-native speakers of English can understand it easily, using simple words and phrasing. If you are unsure about your formulations, do not hesitate to ask for help during the PR review. Requests for help on language are very welcome.
@@ -21,11 +23,10 @@ These are guidelines, not rules set in stone. That is, the purpose is to clarify
 * When writing method (or argument) descriptions, assume that the method is the subject of a declarative sentence, as in “.squared returns the square of a number.”
 * When relevant, use terms and concepts from the Glossary. For example, a common phrase used in SuperCollider is “this parameter cannot be modulated” (referring to a Ugen parameter which cannot be modulated after Synth initialization) ([see Glossary entry]()).
 
-
-[^1]: E
 Issues to settle at a later stage:
 - Handling of syntax shortcuts and method aliases in help files.
 
+***
 
 ### Argument specification
 * Use the tags argument:: and returns:: to document these items. Don’t describe these in the method description body (after method:: ).
@@ -37,6 +38,9 @@ Issues to settle at a later stage:
 * Pursue opportunities to disambiguate and clarify argument options. For example, GrainBuf’s interp argument accepts 1, 2, or 4, so the documentation should clarify that 3 is invalid.
 * When an argument expects a certain range, specify the minimum and maximum valid inputs. Where appropriate, specify invalid inputs: For example 0 is an invalid argument for the exponential range in `.explin`. Mathematical interval notation (such as [0,1)) is welcome, but should be accompanied by prose: “Between zero and one (including zero, not including one).”
 * Clearly document when certain values may cause instability, artifacts, or unexpected behavior (clicks, very loud sounds, etc.).
+
+
+***
 
 ### Text Formatting (as seen by contributors, not HelpBrowser users).
 
@@ -102,6 +106,7 @@ This is a sentence at the end of which is a footnote marker.footnote::
 This sentence is the content of the footnote.
 ::
 ```
+***
 
 ## Footnotes (to this style guide):
 
