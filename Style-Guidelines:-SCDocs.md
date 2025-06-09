@@ -108,8 +108,6 @@ This sentence is the content of the footnote.
 ```
 ***
 
-## Footnotes (to this style guide):
-
 ###### Spelling: 
 A useful table of common differences can be found in the section "Variant spellings by category" of [this resource](https://www.noslangues-ourlanguages.gc.ca/en/blogue-blog/english-spelling-differences-eng##variant-spellings-by-category), where the rightmost column of the table is the American spelling. In general, the [Merriam-Webster](https://www.merriam-webster.com/) dictionary is often taken to be the standard for American spelling.
 
