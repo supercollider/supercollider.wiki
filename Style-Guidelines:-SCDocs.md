@@ -21,7 +21,7 @@ These are guidelines, not rules set in stone. That is, the purpose is to clarify
 * When mentioning methods of classes external to the helpfile, include the respective class name; when mentioning methods of the class you are documenting, omit the class name. (E.g., in a helpfile for `Function`, you would write `.fork`, but in a helpfile for any other class, you would write `Function.fork`) 
 * External references should at least include an author and year of publication (or url and last update of website). When referencing external sources, you can use any citation format you want, but the [_Chicago Manual of Style_ format](#example-citation-formatting) is preferred.
 * When writing method (or argument) descriptions, assume that the method is the subject of a declarative sentence, as in “.squared returns the square of a number.”
-* When relevant, use terms and concepts from the Glossary. For example, a common phrase used in SuperCollider is “this parameter cannot be modulated” (referring to a Ugen parameter which cannot be modulated after Synth initialization) ([see Glossary entry]()).
+* When relevant, use terms and concepts from the Glossary. For example, a common phrase used in SuperCollider is “this parameter cannot be modulated” (referring to a Ugen parameter which cannot be modulated after Synth initialization) ([see Glossary entry](https://docs.supercollider.online/Guides/Glossary.html)).
 
 Issues to settle at a later stage:
 - Handling of syntax shortcuts and method aliases in help files.
@@ -29,7 +29,7 @@ Issues to settle at a later stage:
 ***
 
 ### Argument specification
-* Use the tags argument:: and returns:: to document these items. Don’t describe these in the method description body (after method:: ).
+* Use the tags argument:: and returns:: to document these items. Do not describe these in the method description body (after method:: ).
 * All arguments should be documented (as specified in this document). If language would be duplicated in various places in one document, it is ok to point a reader to other places (for example an instance method `freq_` might tell the reader to see the specification for the `freq` parameter in the class method `*new`).
 * Return values that differ from the default (`this`) should be documented.
 * Names of arguments should be highlighted in the text using the code:: tag.
