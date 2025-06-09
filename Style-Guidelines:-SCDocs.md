@@ -17,17 +17,12 @@ These are guidelines, not rules set in stone. That is, the purpose is to clarify
 * When referring to classes, use capitalization to help distinguish between discussing a class, and a common word. For example, “the class Function” makes it clear that we’re talking about the class called Function.
 *  Link mentions of classes to their help files (link::Classes/AbstractFunction::) as much as possible; similarly for methods. If a class or method is mentioned many times in one paragraph, it is ok to link only the first appearance. These links can help disambiguate meanings and lead to quicker understanding.
 * When mentioning methods of classes external to the helpfile, include the respective class name; when mentioning methods of the class you are documenting, omit the class name. (E.g., in a helpfile for `Function`, you would write `.fork`, but in a helpfile for any other class, you would write `Function.fork`) 
-* External references should at least include an author and year of publication (or url and last update of website). When referencing external sources, you can use any citation format you want, but the _Chicago Manual of Style_  format is preferred.[^1]
+* External references should at least include an author and year of publication (or url and last update of website). When referencing external sources, you can use any citation format you want, but the [_Chicago Manual of Style_ format](#example-citation-formatting) is preferred.
 * When writing method (or argument) descriptions, assume that the method is the subject of a declarative sentence, as in “.squared returns the square of a number.”
 * When relevant, use terms and concepts from the Glossary. For example, a common phrase used in SuperCollider is “this parameter cannot be modulated” (referring to a Ugen parameter which cannot be modulated after Synth initialization) ([see Glossary entry]()).
 
 
-[^1]: Examples (borrowed from _[Computer Music Journal](https://direct.mit.edu/comj/pages/submission-guidelines)_): 
-Feller, R. 2011. "Formatting References." _Computer Music Journal_ 13(3): 51–55.
-Cahill, M., and B. Terry. 1996. "All About References." _Proceedings of the 1996 International Computer Music Conference_, pp. 51–54.
-Wyse, L., G. Tzanetakis, and D. Van Nort. 2004. _Book References._ New York: John Wiley and Sons.
-
-
+[^1]: E
 Issues to settle at a later stage:
 - Handling of syntax shortcuts and method aliases in help files.
 
@@ -40,7 +35,7 @@ Issues to settle at a later stage:
 * For common arguments (such as `freq`, `phase`, `amp`, etc.), consult and consider using the descriptions from the [SCDoc Template File]() to encourage consistency and clarity.
 * If an argument is used to specify one of multiple options (for example `Env`’s `curve` argument), a table should be used to associate the argument with its result. For guidance on building a table, see the [SCDoc Template File]().
 * Pursue opportunities to disambiguate and clarify argument options. For example, GrainBuf’s interp argument accepts 1, 2, or 4, so the documentation should clarify that 3 is invalid.
-* When an argument expects a certain range, specify the minimum and maximum valid inputs. When appropriate specify invalid inputs, for example 0 is an invalid argument for the exponential range in `.explin`. Mathematical interval notation (such as `[0,1)`) is welcome, but should be accompanied by prose: “Between zero and one (including zero, not including one).”
+* When an argument expects a certain range, specify the minimum and maximum valid inputs. Where appropriate, specify invalid inputs: For example 0 is an invalid argument for the exponential range in `.explin`. Mathematical interval notation (such as [0,1)) is welcome, but should be accompanied by prose: “Between zero and one (including zero, not including one).”
 * Clearly document when certain values may cause instability, artifacts, or unexpected behavior (clicks, very loud sounds, etc.).
 
 ### Text Formatting (as seen by contributors, not HelpBrowser users).
@@ -107,4 +102,13 @@ This is a sentence at the end of which is a footnote marker.footnote::
 This sentence is the content of the footnote.
 ::
 ```
+
+### Example citation formatting:
+
+Follows _Chichago Manual of Style_. Examples are borrowed from _[Computer Music Journal](https://direct.mit.edu/comj/pages/submission-guidelines)_: 
+Feller, R. 2011. "Formatting References." _Computer Music Journal_ 13(3): 51–55.
+Cahill, M., and B. Terry. 1996. "All About References." _Proceedings of the 1996 International Computer Music Conference_, pp. 51–54.
+Wyse, L., G. Tzanetakis, and D. Van Nort. 2004. _Book References._ New York: John Wiley and Sons.
+
+
 
