@@ -10,7 +10,7 @@ These are guidelines, not rules set in stone. That is, the purpose is to clarify
 
 ### Text formatting (as seen by HelpBrowser user) and spelling
 * If possible, documentation should be written so non-native speakers of English can understand it easily, using simple words and phrasing. If you are unsure about your formulations, do not hesitate to ask for help during the PR review. Requests for help on language are very welcome.
-* [American spelling]() is preferred.
+* [American spelling](#spelling) is preferred.
 * Use sentence case (first letter of sentence is capitalized) even in grammatically incomplete sentences, such as "Returns the square root."
 * If unsure, personal pronouns should be the non-binary they.
 * SuperCollider’s documentation follows standard grammar specifications. For example, sentences should start with a capital letter and end with a period.
@@ -103,11 +103,23 @@ This sentence is the content of the footnote.
 ::
 ```
 
+## Footnotes (to this style guide):
+
+### Spelling:
+
+A useful table of common differences can be found in the section "Variant spellings by category" of [this resource](https://www.noslangues-ourlanguages.gc.ca/en/blogue-blog/english-spelling-differences-eng##variant-spellings-by-category), where the rightmost column of the table is the American spelling. 
+
+In general, the [Merriam-Webster](https://www.merriam-webster.com/) dictionary is often taken to be the standard for American spelling.
+
+
 ### Example citation formatting:
 
 Follows _Chichago Manual of Style_. Examples are borrowed from _[Computer Music Journal](https://direct.mit.edu/comj/pages/submission-guidelines)_: 
+
 Feller, R. 2011. "Formatting References." _Computer Music Journal_ 13(3): 51–55.
+
 Cahill, M., and B. Terry. 1996. "All About References." _Proceedings of the 1996 International Computer Music Conference_, pp. 51–54.
+
 Wyse, L., G. Tzanetakis, and D. Van Nort. 2004. _Book References._ New York: John Wiley and Sons.
 
 
