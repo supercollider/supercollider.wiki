@@ -114,7 +114,7 @@ In general, the [Merriam-Webster](https://www.merriam-webster.com/) dictionary i
 
 ### Example citation formatting:
 
-Follows _Chichago Manual of Style_. Examples are borrowed from _[Computer Music Journal](https://direct.mit.edu/comj/pages/submission-guidelines)_: 
+Follows _[Chichago Manual of Style](https://www.chicagomanualofstyle.org/tools_citationguide.html)_. Examples are borrowed from _[Computer Music Journal](https://direct.mit.edu/comj/pages/submission-guidelines)_: 
 
 Feller, R. 2011. "Formatting References." _Computer Music Journal_ 13(3): 51–55.
 
