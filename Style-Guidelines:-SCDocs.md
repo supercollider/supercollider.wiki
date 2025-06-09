@@ -110,15 +110,13 @@ This sentence is the content of the footnote.
 
 ## Footnotes (to this style guide):
 
-###### Spelling: A useful table of common differences can be found in the section "Variant spellings by category" of [this resource](https://www.noslangues-ourlanguages.gc.ca/en/blogue-blog/english-spelling-differences-eng##variant-spellings-by-category), where the rightmost column of the table is the American spelling. In general, the [Merriam-Webster](https://www.merriam-webster.com/) dictionary is often taken to be the standard for American spelling.
+###### Spelling: 
+A useful table of common differences can be found in the section "Variant spellings by category" of [this resource](https://www.noslangues-ourlanguages.gc.ca/en/blogue-blog/english-spelling-differences-eng##variant-spellings-by-category), where the rightmost column of the table is the American spelling. In general, the [Merriam-Webster](https://www.merriam-webster.com/) dictionary is often taken to be the standard for American spelling.
 
-
-###### Example citation formatting: Follows _[Chichago Manual of Style](https://www.chicagomanualofstyle.org/tools_citationguide.html)_. Representative examples (borrowed from _[Computer Music Journal](https://direct.mit.edu/comj/pages/submission-guidelines)_): 
-
-Feller, R. 2011. "Formatting References." _Computer Music Journal_ 13(3): 51–55.
-
-Cahill, M., and B. Terry. 1996. "All About References." _Proceedings of the 1996 International Computer Music Conference_, pp. 51–54.
-
+###### Example citation formatting: 
+Follows _[Chichago Manual of Style](https://www.chicagomanualofstyle.org/tools_citationguide.html)_. Representative examples (borrowed from _[Computer Music Journal](https://direct.mit.edu/comj/pages/submission-guidelines)_):   
+Feller, R. 2011. "Formatting References." _Computer Music Journal_ 13(3): 51–55.  
+Cahill, M., and B. Terry. 1996. "All About References." _Proceedings of the 1996 International Computer Music Conference_, pp. 51–54.  
 Wyse, L., G. Tzanetakis, and D. Van Nort. 2004. _Book References._ New York: John Wiley and Sons.
 
 
