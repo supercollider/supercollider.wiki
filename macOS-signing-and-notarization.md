@@ -9,6 +9,9 @@
 
 First, you’ll need a signing cert. With Apple binaries, this means using a Developer account to create a Developer ID, and creating a signing cert with Keychain.
 
+***NOTE***
+
+you should do all this in a folder / space that is NOT under iCloud sync control. iCloud adds all sorts of Finder junk that will cause your notarization to fail.
 
 ## Signing and notarizing a single plugin file
 
