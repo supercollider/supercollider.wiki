@@ -60,14 +60,7 @@ codesign --deep --force --verify --verbose --timestamp --sign "Developer ID Appl
 
 ditto -c -k --rsrc --keepParent SuperCollider.app SuperCollider.app.zip
 
-
-xcrun altool --notarize-app -t osx -f SuperCollider.app.zip --primary-bundle-id net.sourceforge.supercollider -u YourAppleDevID -p YouAppleAppSpecificPassword
-
-# Notarization-info comes from the above… it is a UUID passed back after the app
-# is uploaded Apple will email you when notarization is completed - OR - take
-# the UUID that comes back and check the status
-
-xcrun altool --notarization-info TheUUID -u YourAppleDevID -p YouAppleAppSpecificPassword
+xcrun notarytool submit SuperCollider.app.zip --apple-id "YourAppleDevID" --team-id YoutTeamIDNoQutes --password "YouAppleAppSpecificPassword" --wait
 
 # after it is accepted, staple your .app:
 
@@ -93,10 +86,17 @@ Save this as QtWebEngineProcess.entitlements
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-    <key>com.apple.security.cs.disable-executable-page-protection</key>
-    <true/>
+	<key>com.apple.security.cs.allow-unsigned-executable-memory</key>
+	<true/>
+	<key>com.apple.security.cs.disable-library-validation</key>
+	<true/>
+	<key>com.apple.security.cs.allow-jit</key>
+	<true/>
+	<key>com.apple.security.cs.disable-executable-page-protection</key>
+	<true/>
 </dict>
 </plist>
+
 ```
 
 Save this as entitlements.plist
