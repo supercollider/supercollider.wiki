@@ -1,3 +1,57 @@
+2025-08-25
+==========
+
+Present: Dennis (capital-g), Ken (code2music), Tobias (HotwheelsSisyphus), Jordan H, Marcin P (dyfer), Ted M, Christof R (Spacechild1)
+
+## Agenda
+
+* Documentation / SCDoc 2.0
+    * status of the docs migration
+* Rough sketch for road to 3.15
+    * plugin interface changes: https://github.com/supercollider/supercollider/issues/6102
+* [Tagged issues](https://github.com/supercollider/supercollider/issues?q=state%3Aopen%20label%3Adev-meeting)
+
+
+## PRs
+
+* https://github.com/supercollider/supercollider/pull/6749 => No specific knowledge needed, on type level "only" => Will be reviewed by Dennis/capital-g and then pulled in by Jordan
+
+* https://github.com/supercollider/supercollider/issues/5604#issuecomment-1233092965
+    * take a look at files from FluCoMa
+    * max 10 MB in total (16/48?)
+    * maybe some breaky stuff which origins from an `.scd` file
+    * Prefer a looped file?
+        * Marcin: I suggest to trim fiddle05 so that it loops nicely without additional trimming
+    * Dennis tries to finalize this by the next meeting, where this will be voted
+
+* https://github.com/supercollider/supercollider/pull/6569 -> Will be tiedied up once more by Dennis and if not reviewed by end of August it will be merged. Marcin will be pinged once the current issues have been adressed.
+
+* https://github.com/supercollider/supercollider/issues/6949 -> Will be tackled incrementally file by file
+
+* https://github.com/supercollider/supercollider/pull/6365 -> Get up and running on current build, rebase it, then ask to get a review from our *sepcial* reviewer? If not, it will be tested in `develop`
+
+## 3.15.0 release
+
+https://github.com/supercollider/supercollider/issues/6102 is the major change of 3.15 - we hope to release 3.15 by the end of January 2026.
+
+In order to provide a more stable/usable version of dev, https://github.com/supercollider/supercollider/pull/6702 will be merged once the C API changes have been layed out, which seems to happen on the end of 2025.
+We may want to prepare a 3.15 sub-branch where all changes regarding re-blocking are collected so they can be tested.
+
+
+## Documentation / SCDoc 2.0
+
+Dennis presented a sketch regarding a road to SCDoc 2.0 which was created by Lucile, Ted and Dennis which can be found at http://hedgedoc.musikinformatik.net/lLCXuzXtRwu6WlPs7CixFw#.
+
+There were some questions/concerns, mainly
+
+* Should SCDoc 2.0 rely on Rust (and/or using the parser of Hadron) or should SCDoc 2.0 stick to C++?
+* Is there a way to group methods and/or how to order methods in the documentation (e.g. the `play` method is probably important and should be put on top)
+* Check if copymethod is respected to make docs more unified - maybe it is also possible to reference other sections
+* Control structures help file as an example for a more complex help file
+
+These issues will be discussed/reviewed internally and once things become a clearer contour it will be presented to the community for feedback.
+
+
 2025-05-28 - the road to 3.14
 =============================
 
