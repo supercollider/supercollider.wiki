@@ -1,3 +1,41 @@
+2025-11-09
+==========
+
+> Attendees: Tobias/HotwheelsSysyphus, Jordan, tedmoore, MarcinP (@dyfer), dns, Jordan, Christof, Julian
+
+## 3.14.1 release
+
+The release gets organized via https://github.com/orgs/supercollider/projects/7
+
+After #7206 is merged, we will create cherry pick PRs which target the 3.14 branch.
+Afterwards, there will be a meeting to publish the 3.14.1-rc1.
+
+## Dev meeting tagged
+
+* https://github.com/supercollider/supercollider/pull/7206 -> approved and merged
+* https://github.com/supercollider/supercollider/pull/7166 -> Checks for argument mismatch between sclang and its primitives. If a mismatch is observed the class library is not compiling. Since it is not a regression of 3.14.0 it will be part of 3.15. See https://github.com/supercollider/supercollider/pull/7166#issuecomment-3508671513
+* https://github.com/supercollider/supercollider/pull/6569 -> Dennis is porting this to audio worklets and ping someone once this is finished
+* https://github.com/supercollider/supercollider/pull/7189 -> different C runtimes change (de-)allocation procedure, this could be a problem. Jordan will take a look at it. The lua and Java API could be relevant examples. Boost still creates some problems - Marcin exposed the symbols of boost etc globally, therefore this creates problems if boost is not matching - maybe we should revert this. Taking a look at the symbols of the sclang library, which shouldn't expose anything regarding boost. 
+* https://github.com/supercollider/supercollider/issues/7200 -> We decided in the dev meeting that we should remove the one located at the root of the dmg.
+* https://github.com/supercollider/supercollider/issues/7217 -> Jordan and Julian introduced this as a general project. Maybe introduce it step-by-step by an "PreviewAbstractObject" for a 3.15 release and have by 3.16 the full abstract object available.
+* https://github.com/supercollider/supercollider/issues/7201 -> Should be added to the release_script for the next release version.
+* https://github.com/supercollider/supercollider/pull/7203 -> It seems like a good idea to issue a warning when this is used and wait for a release until is changed. Will be merged after minor cosmetics have been fixed.
+* https://github.com/supercollider/supercollider/pull/7177 -> We only talked about the review procedure
+* https://github.com/supercollider/supercollider/issues/7204 -> Will be moved to the SuperCollider namespace
+* https://github.com/supercollider/supercollider/pull/6840 -> For 3.15 this will generate an warning message and eventually will be removed via an error
+* https://github.com/supercollider/supercollider/pull/7111 -> Once the pipeline is green, it can be merged.
+* https://github.com/supercollider/supercollider/issues/7192 -> Julian will write a reply for alternative/easier usage
+* https://github.com/supercollider/supercollider/pull/6678 -> Jordan rebases this and may continue working on this
+* https://github.com/supercollider/supercollider/pull/6931 -> squashed and merged 
+
+## YouTube channel
+
+Dennis registered a YouTube channel for SuperCollider to upload videos from the Symposium and from the release party.
+He will create a post in the forum to officially announce it and create a call for a community playlist of SuperCollider compositions through the forum.
+
+https://www.youtube.com/@SuperCollideOnline
+
+
 2025-10-06
 ==========
 
