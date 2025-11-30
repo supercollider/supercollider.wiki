@@ -108,7 +108,7 @@ currently empty
 ### Do we assign PRs to people from the council?
 
 No - PRs should only be assigned by yourself so as not to overwhelm/spam people on the council.
-It is okay to ping people, but it is preferable to ping the team rather than individual people (currently teams are not implemented yet).
+It is okay to ping people, but it is preferable to ping the team rather than individual people.
 
 ### Who is merging PRs?
 
