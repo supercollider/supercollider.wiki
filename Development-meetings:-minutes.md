@@ -1,3 +1,35 @@
+2025-12-07
+==========
+
+In attendance: James McCartney, Julian, Lucile, Dennis, Marcin, Ted M, Tobias, Christof
+
+## PRs
+
+* https://github.com/supercollider/supercollider/pull/7272 - waits for tobias verifying the code by running it
+* https://github.com/supercollider/supercollider/pull/7189
+    * Consider discussing the design before / in parallel with submitting a PR
+    * GC is still difficult
+    * Should also become part of the future package manager
+    * Probably sticking to not using primivitives
+    * probably not part of 3.15 :(
+* https://github.com/supercollider/supercollider/pull/7205 - becomes part of 3.15, probably with a name which indicates that this is not stable/final
+    * https://github.com/supercollider/supercollider/pull/7219 depends on 7205 - will be outsourced into a quark
+* https://github.com/supercollider/supercollider/issues/7258 - discussing language evolution
+    * discussion stemming from https://github.com/supercollider/supercollider/issues/2378
+    * Julian writes a proposal regarding deprecation procedures which will be further discussed in the issue and in and the next dev meeting and then moved to the wiki
+* https://github.com/supercollider/supercollider/issues/7247
+    * At some point we hopefully have a linter/formatter available which we can use to fix these problems properly
+    * Since no tool is currently available to output the desired output, we will tolerate both approaches
+    * Ted updates the wiki and closes the issue
+* https://github.com/supercollider/supercollider/issues/7264 -> `NO_GPL_3` flag will be removed
+
+* Discussing plugin interface changes with Christof
+
+* Deadline for 3.15.0 submissions will be mid-end January 2026, such that a RC will be released in January/February 2026
+
+* Early January will be the next developer meeting
+
+
 2025-11-09
 ==========
 
