@@ -160,7 +160,7 @@ foo . value(bar)
 
 ```
 
-In long chains of method calls on the same object, it may be beneficial to split the method call across two lines. The dot should be on the second line, not the first, and it should be indented one level. Don't put whitespace between the dot and the method name.
+In long chains of method calls on the same object, it may be beneficial to split the method call across two lines. The dot should be on the second line, not the first. While the IDE's auto-indentation does not indent the subsequent lines some users prefer indenting these lines (as seen below). Either is acceptable SuperCollider style. In either case, don't put whitespace between the dot and the method name.
 
 ```supercollider
 Button()
