@@ -1,3 +1,48 @@
+2026-02-02
+==========
+
+> Jordan, Tobias, MarcinP, julian, dns, Christof 
+
+Dev meeting board: <https://github.com/orgs/supercollider/projects/8/views/1>
+
+## 3.15
+
+* Discussion on communicating breaking changes for a release
+* There should be a warning on the download website about the implications that server plugins are not working anymore!
+* Release date: Mid/End march?
+
+## PRs
+
+* https://github.com/supercollider/supercollider/issues/7258 : The length should be around 2 pages, so it is concise. It should exist at around end of April for a SC workshop at ICMC.
+
+* https://github.com/supercollider/supercollider/pull/7166 : This is a breaking change in regards to primitives - if the method in sclang doesn't match its primitive it creates a compilation error. It also adds a compilation error when a primitive doesn't exist.
+  Christof voiced concerns about making this a compile time error, prefering a runtime error for dynamic error catching - but b/c primitives should not be called outside the class library the compilation error is actually beneficial b/c it points out errors and provides an upgrade path.
+  We should be LOUD about this change to the community - maybe we can check if every primitive is exposed via a class library function.
+  Marcin: Maybe make it a warning in 3.15 and turn it off in 3.16?
+  Decission: Primitive checking comes in place w/ 3.15 and a warning if primitive gets called from quark, with making this not possible in 3.16.
+  Needs rebasing. This can be merged by Jordan.
+
+* https://github.com/supercollider/supercollider/pull/6840 : Good to be merged after a rebase and a successful pipeline
+
+* https://github.com/supercollider/supercollider/pull/7203 : Jordan changes the implementation of the error messaging, but then Jordan will merge it afterwards since there are no objections.
+
+* https://github.com/supercollider/supercollider/pull/7285 : merged - the tendency to move towards git submodules seems a good way. See https://stackoverflow.com/questions/913701/how-to-change-the-remote-repository-for-a-git-submodule in case of future breakage.
+
+* https://github.com/supercollider/supercollider/pull/7284 : Julian suggested some small changes - the approved text will be fed-back into the forum. If no objections are voiced, this will be merged.
+
+* https://github.com/supercollider/supercollider/pull/7332 => There will be an update and then it can be merged
+
+* https://github.com/supercollider/supercollider/pull/6943 => Dennis will work on it (probably making a test-like target for scodc build on linux and drop the cmake target)
+
+* https://github.com/supercollider/supercollider/pull/7353 => We discussed improving the error message providing the user with instructions on how to fix this.
+  We also talked about about having a url link in the post window — perhaps this could be a link to the docs (URL/URI handler in qt?). There is a bigger discussion here in how do we apply this to other errors.
+  Otherwise, the content here, was agreed and should be merged before 3.15 and made a policy of all future compiler errors.
+
+## ToDo
+
+* Dennis: Verify that sc3-plugins is inducing a performance penalty
+
+
 2025-12-07
 ==========
 
