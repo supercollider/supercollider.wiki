@@ -1,3 +1,22 @@
+2026-03-11
+==========
+
+
+> Present: Dennis, Marcin, Jordan, Christof
+
+## PRs
+
+* https://github.com/supercollider/supercollider/pull/7363 - Jordan will take a look at it to finish it, will be committed for 3.15
+* https://github.com/supercollider/supercollider/pull/7166 - Christof will review and approve this PR, there are some minor things
+* https://github.com/supercollider/supercollider/pull/7203 - 3.15 will introduce a warning about behavior (which is an edgecase) that will change - in 3.16 this change will take place and will change the warned behavior, allowing therefore for declaring `var` inline version. It would be great if someone would review `HelpSource/LanguageSpecification` - this introduces a non-formal way of explaining the language
+* https://github.com/supercollider/supercollider/pull/7402 - Jordan will review the C++ side of it
+* https://github.com/supercollider/supercollider/pull/7405 - ready to be merged, documentation will be added for the whole plugin interface before 3.15
+* https://github.com/supercollider/supercollider/pull/7394 - Jordan will do some tweaking and is free to merge at some point - the new lexer will be tested by the community in the wild
+* https://github.com/supercollider/supercollider/issues/7386 - see https://github.com/supercollider/supercollider/issues/7386#issuecomment-4042437002
+* https://github.com/supercollider/supercollider/issues/7399 - The propsal granted [stamp]
+* https://github.com/supercollider/supercollider/issues/4727 - use check inputs and throw error, see https://github.com/supercollider/supercollider/issues/4727#issuecomment-4042511827
+* https://github.com/supercollider/supercollider/pull/7397 - Chistof had some minor comments, but once these are implemented by Jordan he can merge it
+
 2026-02-02
 ==========
 
