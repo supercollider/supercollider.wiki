@@ -49,7 +49,7 @@ The shell command to run the server is configurable in sclang, and stored as `Se
 - **Linux:** `"PATH=$(dirname($readlink /proc/$PPID/exe):PATH; exec scsynth"`
   - uses the `scsynth` in the same directory as the active `sclang` binary; if that does not exist, falls back to `PATH`.
 
-- **Windows:** `Platform.resourceDir +/+ "scsynth.exe". 
+- **Windows:** `Platform.resourceDir +/+ "scsynth.exe"`. 
   - By default, this resourceDir is the directory containing the active `sclang.exe`.
 
 When using supernova, the path can either be directly set through `Server.program`, or by calling `Server.supernova`, which will simply replace the substring `"scsynth"` in the current `Server.program` with `"supernova"`. (`Server.scsynth` does the inverse).
