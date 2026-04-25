@@ -1,3 +1,42 @@
+# SC Dev meeting 2026-04-24
+
+> Present: Lucile, Tobias, MarcinP (@dyfer), Jordan, dns, Julian
+
+## meeting procedure:
+go through ToDiscuss items in dev meeting gh project; move to "resolved" after discussion
+voting on coc etc: is there a precedent for voting procedure? aim for unanimous, 2/3, > 50% ? -> no general decision.
+
+## bigger changes: changelogs and PRs
+Dennis suggests changing PR template? 
+PRs to changelog.md directly not so great
+
+## release schedule:
+twice per year too much; 
+yearly, in summer. June not realistic (Christof); 
+later in Summer yes - **aim for "code freeze" end of July**
+Julian suggests making dev buidls more easily available and advertise larger changes in forum.
+Dennis: this may scare off beginners users from the dev version.
+Lucile: Suggestion: publish prototypes on Dennis's website. 
+
+## gh issues/PRs
+
+### sclang related
+> [7449, non-local return](https://github.com/supercollider/supercollider/pull/7449): [comment](https://github.com/supercollider/supercollider/issues/7448#issuecomment-4243038009) in 7448 where stack pter not resetting. Lucile will review; 
+> [7339, duplicate keys inlined switch](https://github.com/supercollider/supercollider/pull/7339): merged.
+> [7394, new lexer](https://github.com/supercollider/supercollider/pull/7394): lucile to review. unicode should be as minimal as possible; unicode issues should go into separate PR. Lucile: issues in corpus/quarks. confusion - and unicode minus. possibly because copied from web (utf16->utf8 undefined). Dennis: ex langs using unicode: julia. Consequences for existing code: No breaking changes with this PR. Mostly re whitespace.
+> (not re lexer, but unicode: marcin: utf16 conversion (qt?). how should failures be handled? throw or silently fail?)
+> [7166, refactor primitives / kwargs](https://github.com/supercollider/supercollider/pull/7166): christof to review,
+> [7413 passing nil](https://github.com/supercollider/supercollider/pull/7413). how much code is affected by this? CL assumes that default vals can't be nil. Julian: we don't know. Lucile: API changes; distinguish justification & mitigation arguments. Marcin: How to communicate the change to user? Dennis suggests collecting cases (dos/don'ts) and also solicit user feedback. Jordan: align SC behavior with other langs (lua); Christof:  how to deal w forwarding? Julian: Performance impact? Inlining !? etc... lots of discussion; needs more documentation at any rate.
+
+### wasm related
+> [7428, wasm scsynth](https://github.com/supercollider/supercollider/pull/7428) Christof to review. Discussion: licensing differences SC_WebAudio.cpp: Affero GPL. So wasm code is AGPL. Lucile: Is code written in that editor now also AGPL? Dennis: Unclear... Dennis will investigate. Julian: Supersonic licensing issues. Christof: more details re licensing and linking, network things... grey area. Agrees with Dennis/Agpl. Lucile:  Google is afraid of AGPL. Christof: Class library is GPL, (while compiler etc. is LGPL). Dennis: idea is to keep things usable.
+> [7440: wasm sclang](https://github.com/supercollider/supercollider/pull/7440) Jordan: Something re shutdown? 
+> Website: what domain? currently Dennis's personal website, move to official sc domain eventually; Jordan: wait until licensing questions are resolved. also of course review & merge.
+
+### other
+> [coc, no ai slop](https://github.com/supercollider/supercollider/pull/7284) follow up on earlier dev meet discussion. State of discussion back then: bring back to forum, someone w community clout/trust but not a current dev should start discussion. Julian suggestion: Decide this unilaterally now, but open to revision/ "bug fixes". Lucile: defend maintainer time; thinking about whether x is a bot or not is not a good way to spend yer time. Dennis suggests vote; unaminous approval.
+> [reblocking - which PR is that ]
+> [7205 abstract object](https://github.com/supercollider/supercollider/pull/7205)  Jordan: "this needs to sit"; Julian: ExperimentalAbstractObject. Marcin: Can this go into a Quark? Jordan: no, it's an intrinsic class.
 2026-03-11
 ==========
 
