@@ -89,13 +89,17 @@ currently empty
 
 #### macOS
 
-* [capital-G](https://github.com/capital-G/) (dscheiba) [intel]
+* [capital-G](https://github.com/capital-G/) (dscheiba)
 * [joshpar](https://github.com/joshpar) (josh) [signing]
 
 #### Windows
 
 * [Spacechild1](https://github.com/spacechild1/) 
 * [jrsurge](https://github.com/jrsurge/)
+
+#### wasm
+
+* [capital-G](https://github.com/capital-G/) (dscheiba)
 
 ### Documentation
 
