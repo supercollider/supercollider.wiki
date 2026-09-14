@@ -1,3 +1,31 @@
+2026-09-14
+==========
+
+> Present: Jordan, Christof, Marcin, Dennis Lee 
+
+## Topics
+
+* Donation setup (not covered in minutes, stay tuned to hear something from Jordan)
+* PRs
+* Release Management
+* IDE (not covered in minutes, stay tuned)
+
+## PRs
+
+* https://github.com/supercollider/supercollider/pull/7291 => @dyfer will review it then it will be merged
+* https://github.com/supercollider/supercollider/pull/7689 => merged
+* https://github.com/supercollider/supercollider/issues/7550 => Dennis will create a PR 
+* https://github.com/supercollider/supercollider/issues/1029 => Not urgent, backlog ;)
+* https://github.com/supercollider/supercollider/pull/7500 => SC <=3.14 implicitly orders the Class initialization by relying on the Symbol Hash of the class name - this can sometimes work, but is not guaranteed since hash is private implementation which can change. Please restore this kind of ordering in this PR again. The plan is that by 3.16 we will have a static analyzer which can warn users about this, so we can make changes to this at some point.
+* https://github.com/supercollider/supercollider/issues/7403 => Christof will continue work on it, will be part of 3.15
+* https://github.com/supercollider/supercollider/issues/7710 => We are thinking about deprecating the WebView for SC 3.15
+
+## Release
+
+Code Freeze for 3.15: 2026-11-01, at which point we will release RC0
+
+**Until then we will increase the rate of developer meetings to every two weeks!**
+
 # SC Dev meeting 2026-04-24
 
 > Present: Lucile, Tobias, MarcinP (@dyfer), Jordan, dns, Julian
