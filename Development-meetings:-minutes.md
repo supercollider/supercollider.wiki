@@ -1,3 +1,42 @@
+2026-10-05
+==========
+
+> Attendees: Jordan, Marcin, Dennis, Christof
+
+## PRs
+
+- https://github.com/supercollider/supercollider/issues/7706 - package manager and SC projects, standalone approach etc
+  - considerations of running everything through Magnet as opposed to using a config file or command line arguments or env variables
+  - issue of scsynth path management
+- https://github.com/supercollider/supercollider/issues/6102 -> big changes are coming, Christof will include 2 more changes and also will try to tackle the SendReply exposure via the plugin API
+- https://github.com/supercollider/supercollider/pull/7718 -> Jordan will merge after fixing the merge conflict
+- https://github.com/supercollider/supercollider/pull/7703 -> This will replace the former approach of clickable links within the IDE post window via `PostURLHandler`
+- https://github.com/supercollider/supercollider/pull/7632 -> Decided to be merged
+- https://github.com/supercollider/supercollider/pull/6159 -> Merged by Christof
+- https://github.com/supercollider/supercollider/pull/7721 -> Merged by Jordan - tldr; `#{^42}` will be a warning in 3.15, and an error in 3.16
+- https://github.com/supercollider/supercollider/pull/7617 - will not be part of 3.15, but probably 3.16. This would introduce new syntax 
+    ```supercollider
+
+    foo( 1, 2, key: 3) { a } { b }
+    // equivalent to
+    foo(1, 2, {a}, {b}, key:3)
+
+    foo(deep: a) { b }
+    // equivalent to
+    foo({b}, deep:a)
+
+
+    foo(am, asdf:e) { .. } // am.foo(asdf:e) {..}
+    foo(asdf:e) { .. } // {...}.foo(asdf:e)
+
+    if(trueB: 3, falseB: 2) {...} // {...}.if(trueB: 3, falseB: 2)
+
+    ```
+- https://github.com/supercollider/supercollider/issues/7403 - PRs incoming
+- https://github.com/supercollider/supercollider/pull/7594 - CMake formatter will come, but will need to decide on how this will be implemented, see https://github.com/supercollider/supercollider/pull/7594#issuecomment-6003187046
+- https://github.com/supercollider/supercollider/pull/7757 approved
+- https://github.com/supercollider/supercollider/pull/7739 -> phrasing will be approved, then merged
+
 2026-09-14
 ==========
 
