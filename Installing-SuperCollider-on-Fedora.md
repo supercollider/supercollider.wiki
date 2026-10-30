@@ -1,3 +1,7 @@
+See https://github.com/supercollider/supercollider/blob/develop/README_LINUX.md for information on installing on Fedora.
+
+<details><summary>Outdated information</summary>
+
 SuperCollider is not available within the official Fedora repositories. There are two ways to install SuperCollider: using the Stanford [Planet CCRMA repo](http://ccrma.stanford.edu/planetccrma/software/planetccrma.html) or building it from source.
 
 ### Install via Planet CCRMA
@@ -249,3 +253,4 @@ To uninstall the sc3-plugins, from the **sc3-plugins/build** directory, run the 
 ## Getting help
 
 If you don't have any luck with the above instructions, feel free to ask for help on the [SuperCollider Slack](https://scsynth.slack.com), or the [SuperCollider Forum](https://scsynth.org).
+</details>
