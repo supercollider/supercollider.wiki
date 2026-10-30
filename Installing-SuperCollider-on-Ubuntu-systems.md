@@ -1,3 +1,7 @@
+See https://github.com/supercollider/supercollider/blob/develop/README_LINUX.md for information on installing on Ubuntu.
+
+<details><summary>Outdated information</summary>
+
 This page gives instructions for installing SuperCollider on Ubuntu and its derived OSes (e.g. Mint / Elementary OS). It covers installing SuperCollider from a package and installing the plugins from source. It does not cover installing SuperCollider from source.
 
 **Note: the most recent PPA release is version 3.9.0, which is old. The default repo contains a SuperCollider package with version 3.10.0, but it is [broken](https://github.com/supercollider/supercollider/issues/5022). For now, [installing from source](https://github.com/supercollider/supercollider/wiki/Installing-SuperCollider-from-source-on-Ubuntu) is the easiest way to get a recent and well-supported version of SuperCollider.**
@@ -144,3 +148,5 @@ You should hear a buzzing sound. If you don't, double check and attempt the inst
     rm -r *
 
 If you still don't have any luck, ask a question [here](http://new-supercollider-mailing-lists-forums-use-these.2681727.n2.nabble.com/SuperCollider-Users-New-Use-this-f2676391.html), providing as much information as you can.
+
+</details>
