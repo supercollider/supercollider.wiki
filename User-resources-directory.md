@@ -3,10 +3,10 @@ A directory of resources for SuperCollider users.
 
 ### Installation (and building from source)
 
-- Installation instructions are found on the SC repository [README.md](https://github.com/supercollider/supercollider/blob/develop/README.md) page.
-- [[Installing SuperCollider from source on Ubuntu]]
-- [[Installing SuperCollider on Fedora]]
-- [[Installing SuperCollider on Ubuntu systems]]
+- Installation instructions are found in the SC repository [README.md](https://github.com/supercollider/supercollider/blob/develop/README.md) page.
+- For Linux, see [README_LINUX.md](https://github.com/supercollider/supercollider/blob/develop/README_LINUX.md)
+- For macOS, see [README_MACOS.md](https://github.com/supercollider/supercollider/blob/develop/README_MACOS.md)
+- For Windows, see [README_WINDOWS.md](https://github.com/supercollider/supercollider/blob/develop/README_WINDOWS.md)
 
 
 ### Learning
