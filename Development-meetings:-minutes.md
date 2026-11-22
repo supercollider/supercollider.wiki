@@ -1,3 +1,26 @@
+2026-11-22
+==========
+
+> Present: herbb, Jordan, scott, jia, Tobias, julian, Stefan, Christof, dns, Marcin
+
+## [Off] Topics
+
+* sclang JIT DSP prototype by Jordan
+
+## PRs
+
+* https://github.com/supercollider/supercollider/pull/7870 => Jia will take care of sourcing new examples (authors of examples will be contacted). This PR has an exempt on the code freeze for 3.15 b/c the changes are rather atomic
+* https://github.com/supercollider/supercollider/pull/7781 -> Scott was asking about obtaining the source code location of the compile error via the exception directly. Loading or compiling invalid code will now throw an exception instead of returning `nil`. Jordan will add scdocs for switching to the old behavior.
+* https://github.com/supercollider/supercollider/issues/7403 and https://github.com/supercollider/supercollider/pull/7873 -> Christof is still working on the string table extension for Synthdef v3. SynthDef v3 will change how LocalBufs are declared in the SynthDef format. This also breaks the plugin API. This will require a PR in sc3-plugins -> https://github.com/supercollider/sc3-plugins/issues/460 - The necessary changes of the plugin folder when version-hopping will be documented in the release notes (i.e.: rename the old extension folder)
+
+... and much more, basically going through <https://github.com/orgs/supercollider/projects/6>
+
+## ToDos for 3.16
+
+* Coordination of LSP efforts
+* SCDoc 2
+
+
 2026-10-05
 ==========
 
