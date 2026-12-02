@@ -1,3 +1,31 @@
+2026-12-02
+==========
+
+in meeting: Dennis, Danny, Marcin, Tobias, Christof
+
+Discussed PRs and Issues:
+- https://github.com/supercollider/supercollider/pull/7828 - nobody on the call understood tail call so we asked for clarification if this is good to be merged
+- https://github.com/supercollider/supercollider/pull/6642 - Marcin will make a new PR with suggested changes/deprecations
+- https://github.com/supercollider/supercollider/pull/7875 - splay etc: discussed naming and functionality
+- https://github.com/supercollider/supercollider/issues/5604 - searching for more sounds continues
+- https://github.com/supercollider/supercollider/issues/7584 - 3.15 meta issue: authors of the major changes should write the appropriate parts of the announcer post
+- https://github.com/supercollider/supercollider/pull/7909 - Marcin will add a test
+- https://github.com/supercollider/supercollider/pull/6879 - testing rebase... rebase compiles after applying whitespace change
+- https://github.com/supercollider/supercollider/issues/5534 - Marcin will add to the docs, including where to find maintainers' GPG keys
+- https://github.com/supercollider/supercollider/issues/7885 - Dennis does not want to do it
+- https://github.com/supercollider/supercollider/issues/7910 - Dennis is working on it right now
+- https://github.com/supercollider/supercollider/issues/7841 - waiting for Jordan to apply review suggestions
+
+Discussed with Christof:
+- https://github.com/supercollider/supercollider/pull/7907 - quit server when parent process terminates: consider making the interface public, and the ability to switch this on/off; 
+- https://github.com/supercollider/supercollider/pull/7864
+- https://github.com/supercollider/supercollider/pull/6101
+- https://github.com/supercollider/supercollider/pull/.... other plugin interface PRs, including the Buffer free for Flucoma on Supernova
+
+We discussed estimated dates:
+- December 10-15 for the next dev meeting
+- December 17-22 for the first release candidate of SC 3.15.0
+
 2026-11-22
 ==========
 
