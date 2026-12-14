@@ -29,7 +29,7 @@ If developing on a version older than 3.9.0, download `UnitTesting` quark separa
 
 The bundled test suite is not added to your SuperCollider compile path by default.
 
-To run the tests you must first add the `testsuite` or `testsuite/classlibrary` folder, from the main SuperCollider source tree, to your SuperCollider compile paths. Recompile. Run `UnitTest.runAll`, or run specific tests from the GUI via `UnitTest.gui`.
+To run the tests you must first add the `testsuite/classlibrary` folder, from the main SuperCollider source tree, to your SuperCollider compile paths. Recompile. Run `UnitTest.runAll`, or run specific tests from the GUI via `UnitTest.gui`.
 
 Note: in order to add the `testsuite` folder to the current sclang config file, you may use the https://github.com/supercollider/supercollider/blob/develop/testsuite/scripts/add_include_path.scd script, found in your local source tree. This script will add the full path to the `testsuite/classlibrary` folder by simply evaluating script's main code block. 
 
