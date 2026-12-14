@@ -59,7 +59,7 @@ To contribute C++ code, you will need to install the tools necessary to run our 
 
 #### For schelp and SuperCollider contributions
 
-In order to contribute code in the SuperCollider language and documentation in schelp, the easiest thing to do is to point sclang toward the files in SCClassLibrary and testsuite, and nothing else. This removes any possibility of interference from extensions and startup files, and will also ensure that the help browser and documentation renderer use the schelp files you are editing.
+In order to contribute code in the SuperCollider language and documentation in schelp, the easiest thing to do is to point sclang toward the files in SCClassLibrary and testsuite/classlibrary, and nothing else. This removes any possibility of interference from extensions and startup files, and will also ensure that the help browser and documentation renderer use the schelp files you are editing.
 
 We would like to have a better workflow for this, but for now, here is a simple way to get set up:
 
@@ -79,7 +79,7 @@ LanguageConfig.excludeDefaultPaths = true;
 
 // add paths from your clone
 LanguageConfig.addIncludePath(~scGitPath +/+ "SCClassLibrary");
-LanguageConfig.addIncludePath(~scGitPath +/+ "testsuite");
+LanguageConfig.addIncludePath(~scGitPath +/+ "testsuite/classlibrary");
 
 // enable developer-oriented warning
 LanguageConfig.postInlineWarnings = true;
