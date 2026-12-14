@@ -1,3 +1,18 @@
+2026-12-14
+==========
+
+at the meeting: Dennis, Marcin, Christof, Julian
+
+
+PRs and Issues from the "Dev meeting" and "3.15.0" projects:
+- https://github.com/supercollider/supercollider/pull/6879 - we discussed testing intricacies for way too long already, let's merge
+- Discussion on https://github.com/supercollider/supercollider/issues/7934, particularly the ugen searching paths; also language config file; we agreed that the option to disable language config (and fix handling paths passed in CLI), as well as an option to disable Quarks would be helpful
+- https://github.com/supercollider/supercollider/issues/7925 - will still deprecate defaultTempDir; change PathName -tmp to post a warning; change Downloads folder to the default OS download folder
+- https://github.com/supercollider/supercollider/pull/7878 - needs follow up from Jordan
+- https://github.com/supercollider/supercollider/pull/7926 - needs some documentations updates
+- https://github.com/supercollider/supercollider/pull/7929 - Julian presented some possibilities of AbstractObject extensions
+
+
 2026-12-02
 ==========
 
