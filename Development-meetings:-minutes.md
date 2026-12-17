@@ -1,3 +1,34 @@
+2026-12-17
+==========
+
+> Present: scztt, Jordan, kamidev, Dennis, Marcin, Christof, Julian
+
+## Discussion regarding Language Config
+
+* Callback to overwrite options before `s.boot` such that server configs can be modified/primed w/o hacks
+* Add a `LanguageConfig.*pluginIncludePaths` which gets passed to the language from a primitive (so e.g. from language config or environment variable?)
+* We should add the server location to the config file
+
+## LSP
+
+Jordan, scztt and Dennis will join and coordinate efforts around LSP/new IDE through a new forum chat channel. Please DM scztt or dennis if you want to join the group.
+
+## PRs
+
+* https://github.com/supercollider/supercollider/pull/7948 - merged
+* https://github.com/supercollider/supercollider/pull/7929 - should use a guide instead of providing documentation of a not yet existing `AbstractObject` class - this will be merged soon
+* https://github.com/supercollider/supercollider/issues/6102 - Big obstacle is still unifying the scsynth/supernova plugin code merge, otherwise this is better, SendReply also needs to be done
+* https://github.com/supercollider/supercollider/pull/7953
+* https://github.com/supercollider/supercollider/issues/6704 - already tackled
+* The location of scsynth and sclang will now be resolved differently - first ENV_VARIABLE, then it will look up relative to ide/sclang/scsynth, afterwards it querry the `PATH` variable
+* https://github.com/supercollider/supercollider/pull/7955 - merged
+* https://github.com/supercollider/supercollider/pull/7940 - julian is okay w/ a warning - he approved it in the meeting and merged it
+* https://github.com/supercollider/supercollider/pull/7926 - merged
+* We will release sc3-plugins 3.15 before SuperCollider 3.15 RC1
+* Next dev meeting 22th
+* Code freeze will be either before or after christmas - this depends on he progress of https://github.com/supercollider/supercollider/issues/6102
+
+
 2026-12-14
 ==========
 
