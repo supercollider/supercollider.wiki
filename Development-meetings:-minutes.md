@@ -1,3 +1,23 @@
+2026-12-22
+==========
+
+> Present: julian, dns, Marcin, Jordan, Christof
+
+## PRs
+
+* https://github.com/supercollider/supercollider/pull/7959 -> Marcin reviewed it and suggested to use https://github.com/supercollider/supercollider/blob/develop/testsuite/scripts/add_include_path.scd 
+* https://github.com/supercollider/supercollider/pull/7915 - needs some reloading before merging
+* https://github.com/supercollider/supercollider/pull/7935 - unclear how to proceed
+* https://github.com/supercollider/supercollider/pull/7828 - needs to be fixed (i.e. merged) b/c this was only introduced in develop
+* https://github.com/supercollider/supercollider/pull/7961 - seems good according to Jordan
+* https://github.com/supercollider/supercollider/pull/7942 - christof will try to re-implement this with a template, so the code duplication reduces
+* https://github.com/supercollider/supercollider/pull/7953 - on linux, the global directory for plugins may change b/c r/n you can not separate stock plugins from e.g. sc3-plugins installed by apt-get. This adds confusion for isolated environments
+* https://github.com/supercollider/supercollider/pull/7953 - change name of the flag, otherwise this can be merged
+* https://github.com/supercollider/supercollider/issues/7962 - change to `std::string` and use boost split like in supernova, then remove `SC_StringParser`
+
+Poll for code freeze between 2027-01-04 to 2027-01-08
+
+
 2026-12-17
 ==========
 
